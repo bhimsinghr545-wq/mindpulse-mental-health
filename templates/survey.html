@@ -1,41 +1,441 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>MindPulse Survey</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MindPulse | Mental Health Assessment</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Plus Jakarta Sans',sans-serif;
+    min-height:100vh;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(137,91,255,.18), transparent 30%),
+        radial-gradient(circle at 90% 80%, rgba(255,120,180,.16), transparent 30%),
+        linear-gradient(135deg,#f8f7ff,#fff);
+    color:#171522;
+}
+
+/* NAVBAR */
+
+.navbar{
+    height:75px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 7%;
+    background:rgba(255,255,255,.82);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(0,0,0,.07);
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:22px;
+    font-weight:800;
+}
+
+.logo-icon{
+    width:40px;
+    height:40px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#7c3cff,#e85aa9);
+    color:white;
+    box-shadow:0 8px 20px rgba(124,60,255,.25);
+}
+
+.logo span{
+    background:linear-gradient(90deg,#713cff,#dc5b9d);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:65px 20px 35px;
+    animation:fadeDown .8s ease;
+}
+
+.badge{
+    display:inline-block;
+    padding:9px 17px;
+    border-radius:30px;
+    background:#f0eaff;
+    color:#713cff;
+    font-size:13px;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.hero h1{
+    font-size:clamp(35px,5vw,58px);
+    line-height:1.08;
+    font-weight:800;
+}
+
+.gradient{
+    background:linear-gradient(90deg,#713cff,#d34da4,#f07861);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    max-width:650px;
+    margin:18px auto;
+    color:#77727f;
+    font-size:16px;
+    line-height:1.7;
+}
+
+/* FORM CARD */
+
+.container{
+    width:min(900px,92%);
+    margin:20px auto 80px;
+}
+
+.card{
+    background:rgba(255,255,255,.9);
+    border:1px solid rgba(120,90,180,.12);
+    border-radius:28px;
+    padding:42px;
+    box-shadow:0 25px 70px rgba(57,37,100,.12);
+    animation:fadeUp 1s ease;
+}
+
+.card-title{
+    font-size:24px;
+    font-weight:800;
+    margin-bottom:7px;
+}
+
+.card-subtitle{
+    color:#88818e;
+    margin-bottom:32px;
+}
+
+/* GRID */
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group.full{
+    grid-column:1/-1;
+}
+
+label{
+    font-size:14px;
+    font-weight:700;
+    margin-bottom:9px;
+}
+
+input,select{
+    width:100%;
+    padding:15px 17px;
+    border:1px solid #e4dfeb;
+    border-radius:13px;
+    background:#faf9fc;
+    font-family:inherit;
+    font-size:14px;
+    outline:none;
+    transition:.3s;
+}
+
+input:focus,select:focus{
+    border-color:#8755ff;
+    background:white;
+    box-shadow:0 0 0 4px rgba(135,85,255,.1);
+    transform:translateY(-1px);
+}
+
+/* BUTTON */
+
+.submit-area{
+    margin-top:35px;
+}
+
+button{
+    width:100%;
+    padding:17px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(90deg,#713cff,#a64bda,#df648f);
+    color:white;
+    font-family:inherit;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    box-shadow:0 12px 25px rgba(113,60,255,.25);
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 30px rgba(113,60,255,.32);
+}
+
+.note{
+    text-align:center;
+    margin-top:18px;
+    color:#96909c;
+    font-size:12px;
+}
+
+/* FLOATING SHAPES */
+
+.circle{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(1px);
+    opacity:.45;
+    z-index:-1;
+    animation:float 6s ease-in-out infinite;
+}
+
+.c1{
+    width:90px;
+    height:90px;
+    background:#cbb8ff;
+    top:25%;
+    left:3%;
+}
+
+.c2{
+    width:120px;
+    height:120px;
+    background:#ffc4df;
+    right:3%;
+    top:45%;
+    animation-delay:1s;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+}
+
+/* MOBILE */
+
+@media(max-width:650px){
+
+    .navbar{
+        padding:0 5%;
+    }
+
+    .hero{
+        padding-top:45px;
+    }
+
+    .card{
+        padding:25px;
+        border-radius:22px;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-group.full{
+        grid-column:auto;
+    }
+
+}
+
+</style>
 </head>
+
 <body>
 
-<h1>MindPulse Mental Health Assessment</h1>
+<div class="circle c1"></div>
+<div class="circle c2"></div>
 
-<form method="POST">
+<!-- NAVBAR -->
 
-    <label>Age</label>
-    <input type="number" name="age" required>
+<nav class="navbar">
 
-    <br><br>
+    <div class="logo">
+        <div class="logo-icon">🧠</div>
+        Mind<span>Pulse</span>
+    </div>
 
-    <label>Gender</label>
-    <select name="gender" required>
-        <option value="Male">Male</option>
-        <option value="Female">Female</option>
-        <option value="Other">Other</option>
-    </select>
+</nav>
 
-    <br><br>
 
-    <label>Stress Level</label>
-    <input type="number" name="stress_level" min="1" max="10" required>
+<!-- HERO -->
 
-    <br><br>
+<section class="hero">
 
-    <label>Sleep Hours</label>
-    <input type="number" name="sleep_hours" min="0" max="24" step="0.1" required>
+    <div class="badge">✦ AI-Powered Mental Wellness</div>
 
-    <br><br>
+    <h1>
+        Mental Health <span class="gradient">Assessment</span>
+    </h1>
 
-    <button type="submit">Submit Assessment</button>
+    <p>
+        Take a short assessment to understand your current
+        mental wellness indicators and get meaningful insights.
+    </p>
 
-</form>
+</section>
+
+
+<!-- FORM -->
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="card-title">
+            Tell us about yourself
+        </div>
+
+        <div class="card-subtitle">
+            Please provide the following information to continue.
+        </div>
+
+
+        <form method="POST">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Age</label>
+
+                    <input
+                        type="number"
+                        name="age"
+                        min="1"
+                        max="100"
+                        placeholder="Enter your age"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Gender</label>
+
+                    <select name="gender" required>
+
+                        <option value="">Select gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Stress Level</label>
+
+                    <input
+                        type="number"
+                        name="stress_level"
+                        min="1"
+                        max="10"
+                        placeholder="1 - 10"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Sleep Hours</label>
+
+                    <input
+                        type="number"
+                        name="sleep_hours"
+                        min="0"
+                        max="24"
+                        step="0.1"
+                        placeholder="e.g. 7.5"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="submit-area">
+
+                <button type="submit">
+                    Start My Assessment&nbsp; →
+                </button>
+
+                <div class="note">
+                    🔒 Your information is used only for this assessment.
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
 
 </body>
 </html>
