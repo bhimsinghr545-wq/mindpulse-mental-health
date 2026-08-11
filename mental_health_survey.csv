@@ -1,0 +1,1201 @@
+Age,Gender,family_history,work_interfere,no_employees,remote_work,tech_company,benefits,care_options,wellness_program,seek_help,anonymity,leave,mental_vs_physical,obs_consequence,sleep_hours,stress_level,physical_activity,treatment
+29,Male,No,Sometimes,6-25,No,Yes,Don't know,Not sure,No,Yes,Don't know,Somewhat difficult,No,No,7.3,10,Moderate,0
+24,Female,No,Sometimes,1-5,Yes,Yes,Yes,No,No,No,Don't know,Very easy,Yes,No,6.2,1,Moderate,0
+46,Female,Yes,Often,26-100,Yes,No,Yes,No,No,Don't know,Yes,Very easy,Yes,No,7.9,7,Moderate,1
+28,Female,No,Rarely,100-500,Yes,No,Yes,Yes,No,No,Don't know,Very easy,No,No,5.7,2,High,0
+50,Male,No,Sometimes,1-5,No,No,Don't know,No,No,Don't know,Don't know,Don't know,Don't know,No,7.2,2,High,0
+23,Male,Yes,Rarely,500-1000,No,No,Yes,Not sure,Yes,Yes,Yes,Somewhat difficult,Yes,No,6.8,8,Moderate,1
+64,Male,Yes,Never,1-5,No,Yes,No,Yes,Yes,Yes,No,Very difficult,No,No,9.2,9,Low,1
+32,Female,No,Rarely,6-25,No,Yes,Yes,Yes,Don't know,Don't know,Don't know,Don't know,Yes,Yes,8.3,6,Low,0
+49,Female,Yes,Sometimes,26-100,No,Yes,No,No,No,Don't know,Don't know,Don't know,Don't know,No,8.6,1,Moderate,0
+28,Female,No,Rarely,6-25,No,Yes,Don't know,Not sure,Don't know,Don't know,Yes,Somewhat difficult,No,No,5.8,1,High,0
+40,Male,No,Sometimes,1-5,No,Yes,Yes,Yes,Yes,Don't know,No,Somewhat difficult,Don't know,No,6.3,7,Moderate,0
+43,Non-Binary/Other,Yes,Rarely,6-25,No,No,No,No,No,No,Don't know,Somewhat easy,No,No,6.8,8,High,1
+51,Female,Yes,Sometimes,100-500,Yes,Yes,Yes,No,Yes,Yes,Don't know,Very easy,Don't know,No,8.3,3,High,0
+63,Male,No,Rarely,26-100,No,Yes,Yes,Yes,No,Don't know,Yes,Somewhat difficult,Yes,No,7.3,9,Moderate,0
+51,Male,Yes,Sometimes,26-100,Yes,Yes,Don't know,No,No,No,Don't know,Somewhat difficult,No,No,5.8,4,High,1
+46,Male,Yes,Often,26-100,No,No,Yes,Yes,Yes,No,No,Don't know,Yes,No,5.9,4,High,1
+21,Male,No,Sometimes,1-5,No,Yes,No,Not sure,No,No,Yes,Somewhat easy,Yes,No,8.4,3,Moderate,0
+34,Male,No,Sometimes,1000+,Yes,No,Yes,No,No,No,No,Somewhat difficult,Don't know,No,7.3,8,Moderate,0
+52,Male,Yes,Rarely,1-5,Yes,No,Yes,No,No,Don't know,Don't know,Somewhat difficult,No,No,6.9,9,Moderate,1
+30,Male,No,Sometimes,1000+,No,No,Yes,Yes,No,Yes,Yes,Very easy,No,No,6.8,1,Low,0
+58,Female,No,Rarely,26-100,Yes,No,No,Yes,No,Don't know,Yes,Somewhat difficult,Don't know,No,8.0,2,Moderate,0
+56,Male,No,Rarely,1000+,No,Yes,Yes,Not sure,Yes,No,Don't know,Somewhat easy,No,Yes,5.4,1,Low,0
+32,Male,No,Sometimes,1-5,No,Yes,No,No,No,No,Don't know,Somewhat easy,Don't know,No,6.9,4,Low,0
+46,Male,No,Often,26-100,No,Yes,Yes,No,No,No,Yes,Somewhat easy,Yes,No,6.9,10,High,1
+46,Male,No,Never,6-25,No,Yes,Yes,No,No,No,Yes,Very easy,Don't know,Yes,5.2,7,Moderate,0
+28,Female,No,Sometimes,1-5,No,Yes,No,No,Don't know,No,Don't know,Somewhat easy,Yes,No,6.5,7,Low,0
+49,Male,Yes,Sometimes,26-100,No,No,Don't know,Yes,No,No,Don't know,Somewhat difficult,No,No,9.8,6,Low,1
+19,Male,No,Never,6-25,No,Yes,Yes,Yes,No,No,Yes,Somewhat easy,No,No,5.7,5,High,0
+64,Female,Yes,Rarely,26-100,No,No,No,Yes,Don't know,No,Don't know,Somewhat easy,No,No,7.0,4,High,0
+31,Male,Yes,Rarely,1-5,No,Yes,Yes,No,Don't know,Yes,Yes,Very easy,No,No,4.1,8,Low,1
+37,Female,Yes,Never,6-25,No,Yes,No,Yes,No,Yes,Don't know,Very easy,No,No,6.6,7,High,0
+39,Male,No,Rarely,100-500,Yes,No,Don't know,Yes,Don't know,No,No,Somewhat easy,Don't know,No,5.4,10,Low,1
+28,Male,No,Rarely,26-100,Yes,Yes,Don't know,Not sure,No,Yes,Don't know,Somewhat easy,Don't know,No,6.3,1,Moderate,0
+44,Female,Yes,Rarely,26-100,No,Yes,No,Yes,No,Don't know,Yes,Somewhat difficult,Don't know,No,7.4,6,Moderate,0
+20,Non-Binary/Other,Yes,Sometimes,26-100,Yes,Yes,Yes,No,No,No,Don't know,Very difficult,Don't know,No,5.3,2,High,1
+34,Female,No,Sometimes,100-500,Yes,Yes,Don't know,Yes,No,Don't know,Don't know,Very easy,Don't know,No,7.1,4,High,0
+61,Male,No,Often,6-25,No,Yes,No,Yes,Yes,Don't know,No,Very easy,Don't know,No,5.8,5,Low,1
+45,Male,Yes,Rarely,26-100,Yes,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,Don't know,No,5.1,8,Moderate,1
+46,Female,No,Sometimes,1000+,Yes,Yes,Yes,Yes,Don't know,Don't know,Yes,Somewhat easy,No,Yes,8.1,6,Low,1
+38,Male,No,Often,100-500,No,Yes,Don't know,Not sure,No,No,Don't know,Somewhat easy,Don't know,No,5.6,2,Moderate,1
+64,Male,No,Sometimes,26-100,No,Yes,Don't know,No,No,Don't know,Don't know,Very difficult,Don't know,No,6.2,5,Moderate,0
+33,Male,Yes,Rarely,26-100,Yes,Yes,Yes,Yes,Yes,Don't know,Don't know,Very difficult,Don't know,No,6.1,5,Low,1
+54,Male,No,Sometimes,100-500,No,Yes,No,Yes,No,Yes,Don't know,Very easy,No,Yes,7.1,6,Moderate,1
+37,Female,No,Rarely,26-100,No,No,Don't know,No,No,No,Don't know,Don't know,Yes,Yes,6.8,1,Low,0
+23,Male,No,Rarely,1-5,No,Yes,Yes,Yes,No,No,Yes,Very easy,Don't know,No,6.6,8,Moderate,0
+36,Female,No,Sometimes,6-25,Yes,Yes,Yes,Yes,Don't know,No,No,Somewhat difficult,Don't know,No,5.9,3,Moderate,0
+22,Male,No,Sometimes,100-500,No,Yes,No,No,Yes,No,Don't know,Somewhat difficult,No,No,6.5,5,Low,0
+20,Male,Yes,Never,6-25,No,No,Yes,Not sure,Yes,No,No,Somewhat difficult,Yes,No,7.2,7,High,0
+18,Male,No,Often,100-500,No,Yes,Yes,No,No,No,Don't know,Somewhat easy,No,No,7.0,3,Low,0
+55,Male,No,Sometimes,6-25,No,Yes,No,No,No,No,Don't know,Somewhat easy,No,No,8.3,10,Moderate,0
+32,Non-Binary/Other,Yes,Sometimes,26-100,No,Yes,Don't know,Not sure,Don't know,Don't know,Yes,Somewhat easy,No,No,7.8,6,Moderate,1
+51,Female,No,Often,1-5,Yes,Yes,No,Yes,No,Don't know,Yes,Very easy,No,No,8.2,5,Low,1
+52,Female,Yes,Rarely,6-25,No,Yes,No,Not sure,No,No,Yes,Very easy,Don't know,Yes,8.6,7,Low,1
+42,Female,Yes,Often,1000+,Yes,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,Don't know,No,7.0,10,High,1
+41,Female,No,Sometimes,500-1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,No,7.9,3,Moderate,0
+29,Female,No,Never,26-100,No,No,No,Not sure,No,No,Yes,Somewhat difficult,Don't know,No,7.2,2,Low,0
+35,Male,No,Sometimes,26-100,Yes,Yes,Yes,Yes,Yes,Don't know,Don't know,Very easy,No,Yes,8.5,4,Low,0
+32,Male,Yes,Sometimes,26-100,No,Yes,Don't know,Yes,No,No,Don't know,Very difficult,Yes,Yes,4.5,3,High,1
+61,Male,No,Sometimes,26-100,Yes,Yes,Yes,No,No,No,Don't know,Very easy,No,No,6.4,4,Low,0
+33,Male,Yes,Often,26-100,Yes,No,Yes,No,Yes,Don't know,Don't know,Don't know,No,No,7.3,7,High,1
+44,Male,Yes,Sometimes,1-5,No,No,Yes,Yes,Yes,Don't know,Don't know,Somewhat easy,Don't know,No,7.5,5,Low,1
+25,Male,No,Sometimes,26-100,Yes,Yes,Don't know,Yes,No,Yes,Yes,Somewhat easy,Don't know,No,6.8,4,Moderate,0
+63,Female,No,Often,100-500,No,Yes,Yes,No,No,Yes,Don't know,Don't know,No,No,4.6,6,Low,1
+42,Male,No,Sometimes,1000+,Yes,Yes,Yes,Not sure,Don't know,No,No,Somewhat easy,Yes,No,6.6,7,Moderate,0
+34,Male,Yes,Rarely,1-5,No,Yes,Yes,No,Yes,No,Don't know,Very easy,Yes,No,7.9,5,Moderate,0
+46,Male,No,Often,100-500,No,Yes,Don't know,Not sure,Yes,Don't know,Don't know,Somewhat easy,Don't know,No,6.4,7,Moderate,0
+25,Male,No,Rarely,26-100,No,Yes,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,Don't know,No,6.9,3,Low,0
+32,Female,No,Sometimes,26-100,No,Yes,Yes,Yes,No,Yes,No,Somewhat easy,No,No,9.3,7,Moderate,0
+44,Male,No,Often,1-5,No,Yes,Yes,No,No,Don't know,Yes,Somewhat easy,No,No,6.6,3,Low,0
+63,Non-Binary/Other,Yes,Sometimes,26-100,Yes,Yes,No,No,Don't know,Don't know,Don't know,Very difficult,Don't know,Yes,6.6,6,Low,1
+24,Female,Yes,Sometimes,6-25,Yes,Yes,Yes,Yes,No,Don't know,Yes,Somewhat difficult,Don't know,No,7.1,8,High,1
+20,Male,No,Sometimes,6-25,No,Yes,Yes,Yes,Yes,No,Don't know,Very easy,Yes,No,7.1,6,Moderate,0
+46,Male,Yes,Sometimes,100-500,Yes,Yes,Yes,Not sure,No,No,Don't know,Very difficult,Don't know,Yes,7.0,10,Low,1
+61,Female,Yes,Often,100-500,No,Yes,No,Not sure,Don't know,Yes,Don't know,Somewhat easy,No,No,7.3,3,High,1
+41,Female,No,Rarely,26-100,Yes,Yes,No,No,No,Yes,Don't know,Somewhat easy,Yes,No,5.3,5,High,0
+20,Female,No,Never,1000+,No,Yes,No,Yes,No,No,Don't know,Somewhat easy,No,No,6.6,9,Moderate,0
+37,Female,No,Rarely,6-25,No,Yes,Don't know,Not sure,Don't know,No,Yes,Somewhat difficult,Yes,No,5.2,8,Moderate,1
+63,Male,No,Sometimes,6-25,Yes,Yes,Don't know,Not sure,No,Yes,Yes,Somewhat easy,No,No,6.9,6,High,0
+32,Male,No,Sometimes,26-100,No,Yes,Yes,No,No,Don't know,Don't know,Somewhat difficult,No,No,7.6,9,Moderate,0
+42,Male,Yes,Sometimes,6-25,Yes,Yes,No,Not sure,No,Yes,Don't know,Very easy,No,No,6.6,2,Moderate,0
+47,Female,Yes,Rarely,6-25,No,Yes,No,Not sure,No,Don't know,Don't know,Don't know,No,No,5.6,9,Moderate,1
+31,Female,Yes,Sometimes,6-25,Yes,No,Don't know,Not sure,Yes,No,Don't know,Somewhat difficult,No,Yes,6.2,10,Low,1
+24,Male,No,Never,1-5,No,Yes,Yes,Not sure,No,Don't know,Yes,Somewhat easy,Yes,No,9.1,10,High,0
+34,Male,No,Rarely,100-500,No,No,No,No,Yes,Yes,Yes,Somewhat difficult,Don't know,No,8.7,6,Moderate,0
+61,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,No,Don't know,Don't know,Yes,Somewhat difficult,No,Yes,6.1,9,Moderate,1
+37,Male,No,Never,26-100,Yes,No,Don't know,No,No,Yes,Don't know,Very easy,No,No,6.1,4,Low,0
+53,Female,No,Rarely,1-5,No,Yes,Yes,No,No,No,Yes,Very easy,Don't know,No,6.7,5,Low,0
+26,Female,Yes,Rarely,26-100,Yes,Yes,Yes,Not sure,Yes,No,Yes,Very easy,No,Yes,8.4,2,Low,1
+55,Female,No,Never,6-25,No,Yes,Yes,Not sure,Yes,Yes,Don't know,Very difficult,No,No,4.5,3,Low,0
+39,Male,Yes,Sometimes,100-500,No,Yes,Yes,No,No,No,No,Somewhat easy,No,No,6.1,1,Moderate,0
+19,Male,Yes,Rarely,26-100,Yes,No,No,No,No,Don't know,Don't know,Somewhat easy,Don't know,No,7.3,4,Low,0
+41,Female,Yes,Sometimes,6-25,No,No,Yes,No,No,Don't know,No,Very easy,Don't know,No,7.2,2,Low,0
+25,Female,Yes,Sometimes,26-100,No,Yes,Yes,No,No,Yes,No,Somewhat easy,Yes,No,6.2,2,Moderate,0
+28,Male,No,Sometimes,1-5,No,Yes,Don't know,No,No,Yes,No,Somewhat easy,Don't know,No,6.5,1,Moderate,0
+30,Female,Yes,Often,26-100,No,Yes,Yes,Yes,No,Yes,Don't know,Somewhat difficult,Yes,No,7.2,10,Low,1
+34,Male,Yes,Sometimes,6-25,Yes,No,No,No,No,Yes,No,Don't know,Don't know,No,6.3,2,Low,0
+25,Male,No,Sometimes,500-1000,Yes,Yes,Yes,Yes,No,Don't know,Yes,Somewhat easy,No,No,5.4,4,High,0
+38,Male,Yes,Often,1-5,No,Yes,Yes,Yes,No,No,Yes,Somewhat easy,Don't know,No,6.6,6,Low,1
+35,Male,No,Rarely,26-100,No,Yes,Don't know,Not sure,Yes,No,Yes,Somewhat easy,No,No,7.0,7,High,0
+47,Male,No,Often,6-25,Yes,No,No,Yes,Yes,Don't know,Don't know,Very difficult,No,No,4.0,7,Low,1
+35,Male,No,Never,6-25,No,Yes,Yes,Yes,No,No,Yes,Very easy,Don't know,No,7.3,7,Moderate,0
+63,Female,No,Rarely,26-100,No,No,Don't know,Yes,Yes,No,Don't know,Somewhat easy,Don't know,Yes,8.1,4,Low,0
+64,Male,Yes,Never,500-1000,Yes,No,Don't know,Yes,No,No,Yes,Somewhat difficult,Yes,No,6.3,5,Moderate,0
+48,Male,No,Sometimes,6-25,No,Yes,Don't know,No,No,No,Don't know,Very easy,No,No,6.4,3,Low,0
+55,Female,Yes,Sometimes,1-5,Yes,Yes,Yes,No,Don't know,No,Don't know,Somewhat easy,No,No,5.8,1,Low,1
+49,Male,No,Sometimes,6-25,No,No,Yes,Not sure,No,Yes,Don't know,Somewhat difficult,No,No,6.6,8,Low,1
+28,Male,Yes,Rarely,1-5,Yes,Yes,No,Yes,Yes,No,Don't know,Very easy,No,Yes,6.1,10,Moderate,1
+62,Female,No,Rarely,1-5,No,No,No,Yes,No,Yes,Yes,Somewhat easy,No,No,8.7,7,High,0
+42,Male,No,Never,26-100,Yes,Yes,Yes,Yes,No,Yes,Don't know,Somewhat easy,No,No,7.0,9,Low,0
+50,Male,Yes,Rarely,1-5,No,Yes,No,No,Yes,No,Yes,Somewhat easy,Yes,No,4.0,10,Low,1
+55,Male,Yes,Often,1-5,No,No,Yes,No,No,No,No,Very easy,No,No,7.5,4,Moderate,1
+58,Male,No,Rarely,100-500,Yes,Yes,No,Not sure,No,No,Don't know,Don't know,Yes,No,9.0,5,High,0
+25,Female,No,Sometimes,6-25,No,Yes,Yes,No,No,No,Yes,Very easy,No,No,7.5,5,Moderate,0
+28,Female,Yes,Sometimes,1-5,No,No,No,No,No,No,Don't know,Somewhat difficult,Don't know,No,8.3,7,High,1
+39,Female,No,Rarely,6-25,Yes,Yes,Yes,Not sure,No,Yes,No,Very easy,Yes,No,7.7,9,Low,0
+41,Female,No,Sometimes,26-100,No,Yes,Don't know,Not sure,Don't know,No,Don't know,Somewhat easy,No,No,8.1,8,Low,1
+58,Female,No,Never,6-25,Yes,Yes,No,Yes,Yes,Don't know,Don't know,Very easy,No,No,8.0,7,Low,0
+34,Male,Yes,Never,26-100,No,No,No,Yes,Don't know,Yes,Don't know,Very easy,No,Yes,8.0,1,Moderate,0
+29,Female,No,Never,1-5,No,No,Don't know,No,No,Don't know,Don't know,Very easy,Don't know,Yes,7.2,10,Low,0
+63,Male,Yes,Sometimes,26-100,No,Yes,No,No,Don't know,Don't know,Don't know,Somewhat easy,No,No,4.6,6,Low,1
+49,Female,No,Rarely,6-25,Yes,No,Don't know,Not sure,Yes,Yes,Don't know,Somewhat easy,Yes,No,5.4,10,Low,1
+32,Female,No,Sometimes,26-100,No,No,Yes,No,Yes,Yes,Yes,Very easy,Don't know,No,5.4,9,Moderate,1
+33,Male,Yes,Sometimes,100-500,No,Yes,Yes,Yes,No,Don't know,Don't know,Don't know,Don't know,No,3.5,7,Low,1
+39,Male,No,Rarely,26-100,No,Yes,Yes,Not sure,Don't know,Yes,No,Somewhat easy,Yes,No,6.2,1,Low,0
+45,Male,Yes,Sometimes,6-25,No,Yes,Yes,Not sure,No,Don't know,Yes,Somewhat easy,No,No,8.6,9,High,1
+37,Male,No,Sometimes,6-25,No,Yes,Don't know,Yes,No,No,Yes,Very easy,No,No,4.9,3,Low,1
+50,Female,No,Never,6-25,Yes,Yes,Yes,Not sure,Don't know,No,Yes,Somewhat easy,Yes,No,7.7,9,Low,0
+27,Female,No,Rarely,6-25,Yes,No,No,Yes,Yes,Yes,Don't know,Somewhat difficult,No,No,7.5,4,Moderate,0
+57,Male,Yes,Sometimes,6-25,Yes,Yes,No,Yes,No,No,Don't know,Somewhat easy,No,Yes,7.1,9,High,1
+49,Male,No,Rarely,100-500,Yes,Yes,No,Not sure,Don't know,No,Don't know,Somewhat easy,Yes,No,8.3,8,Moderate,0
+50,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,No,No,No,Don't know,Somewhat easy,Don't know,No,6.7,7,Low,1
+19,Male,Yes,Rarely,26-100,Yes,Yes,No,Yes,No,Don't know,Yes,Somewhat difficult,No,No,8.8,4,High,0
+50,Male,No,Rarely,26-100,Yes,Yes,Yes,Yes,No,Don't know,Yes,Very easy,No,No,6.5,9,Moderate,0
+50,Male,Yes,Never,26-100,Yes,Yes,Yes,No,No,No,No,Somewhat easy,Don't know,Yes,7.2,4,Low,0
+58,Female,Yes,Rarely,1-5,Yes,Yes,No,Yes,Yes,Don't know,Don't know,Very easy,Yes,No,6.6,1,Moderate,0
+30,Male,No,Sometimes,100-500,Yes,Yes,No,No,Don't know,Don't know,Yes,Somewhat easy,No,No,5.6,6,Moderate,0
+47,Male,Yes,Rarely,6-25,Yes,No,Yes,No,No,Don't know,Don't know,Very easy,No,No,5.0,4,Moderate,0
+50,Female,Yes,Sometimes,100-500,No,Yes,Don't know,Yes,No,No,Don't know,Don't know,No,No,7.5,10,High,1
+30,Male,No,Often,100-500,No,Yes,Yes,No,No,Don't know,Don't know,Somewhat difficult,No,No,8.6,3,Moderate,0
+43,Non-Binary/Other,Yes,Sometimes,100-500,Yes,Yes,Yes,Not sure,Yes,No,Don't know,Somewhat easy,Yes,No,7.1,5,High,1
+39,Non-Binary/Other,No,Sometimes,26-100,No,Yes,Yes,No,Yes,No,Don't know,Somewhat easy,Yes,No,7.5,3,Moderate,0
+56,Male,No,Rarely,1-5,Yes,Yes,No,Yes,No,Don't know,Yes,Somewhat easy,Yes,No,4.8,9,Low,1
+19,Male,No,Rarely,6-25,Yes,Yes,No,Yes,No,Yes,Yes,Somewhat easy,Don't know,No,7.3,6,Moderate,0
+55,Male,No,Sometimes,26-100,Yes,No,Yes,No,No,Yes,Don't know,Somewhat difficult,Yes,No,4.1,3,Low,0
+56,Male,Yes,Rarely,6-25,No,Yes,Yes,Not sure,No,Don't know,Don't know,Very easy,Yes,No,5.2,5,Low,1
+43,Male,Yes,Sometimes,500-1000,No,Yes,No,Yes,No,Yes,Don't know,Don't know,Don't know,No,8.5,8,Moderate,1
+63,Female,No,Rarely,6-25,Yes,No,Yes,Yes,Yes,Don't know,Yes,Somewhat easy,No,No,6.8,8,Moderate,0
+32,Male,No,Sometimes,6-25,Yes,No,Yes,No,No,No,Don't know,Don't know,No,No,6.9,6,Low,0
+51,Male,No,Often,6-25,No,Yes,No,No,No,Yes,Yes,Very easy,Yes,Yes,7.5,5,Low,1
+59,Male,Yes,Often,6-25,Yes,No,Yes,Yes,No,No,Yes,Somewhat easy,Don't know,Yes,7.8,5,Low,1
+61,Female,Yes,Sometimes,26-100,Yes,Yes,Don't know,Not sure,Yes,Don't know,Yes,Very easy,Yes,No,6.4,1,High,0
+57,Male,Yes,Sometimes,100-500,No,Yes,Yes,Yes,No,No,No,Somewhat difficult,Don't know,No,7.2,2,Low,1
+28,Male,No,Sometimes,26-100,No,No,No,No,Yes,Don't know,Yes,Somewhat easy,Don't know,No,6.7,4,Moderate,0
+20,Male,No,Sometimes,100-500,No,Yes,No,No,No,Don't know,Yes,Very difficult,No,Yes,4.8,6,Moderate,1
+23,Non-Binary/Other,No,Never,500-1000,No,Yes,Don't know,No,No,No,Don't know,Very difficult,Yes,No,6.3,7,Moderate,0
+26,Male,No,Rarely,100-500,Yes,Yes,Yes,Yes,Yes,Yes,Don't know,Somewhat difficult,No,Yes,7.3,1,Low,0
+23,Female,Yes,Sometimes,1-5,Yes,Yes,No,No,No,Don't know,Don't know,Somewhat difficult,No,No,6.3,8,Low,1
+26,Female,No,Often,100-500,No,Yes,No,Yes,No,No,No,Somewhat difficult,No,No,6.3,1,Moderate,0
+56,Male,No,Rarely,6-25,Yes,Yes,No,Yes,Yes,Yes,Don't know,Somewhat difficult,No,No,7.8,9,Moderate,0
+48,Female,No,Sometimes,1-5,No,No,No,No,Yes,Don't know,Yes,Somewhat easy,Don't know,Yes,7.0,4,Moderate,0
+49,Male,No,Sometimes,26-100,No,No,No,No,Don't know,Don't know,Yes,Somewhat difficult,No,Yes,7.3,7,Moderate,0
+58,Female,No,Sometimes,6-25,No,No,Don't know,Yes,No,No,Don't know,Don't know,Don't know,No,4.7,6,Low,1
+29,Female,No,Sometimes,1-5,Yes,Yes,Yes,Yes,Don't know,No,Yes,Somewhat easy,Don't know,Yes,7.4,9,Low,1
+25,Male,Yes,Rarely,1-5,No,Yes,Yes,Not sure,No,No,Don't know,Don't know,Yes,No,5.4,2,High,0
+25,Male,Yes,Sometimes,1-5,No,No,Don't know,Not sure,No,No,Don't know,Very easy,Don't know,No,6.8,7,Moderate,1
+45,Female,No,Sometimes,500-1000,No,No,Yes,Yes,No,Don't know,Don't know,Somewhat easy,Yes,Yes,5.4,5,Moderate,1
+37,Male,Yes,Sometimes,1-5,Yes,Yes,Don't know,No,No,Don't know,Don't know,Very easy,Don't know,No,8.0,7,Moderate,1
+64,Male,Yes,Rarely,6-25,Yes,Yes,No,No,No,No,Don't know,Very easy,Yes,No,9.2,1,Low,0
+24,Male,Yes,Sometimes,26-100,Yes,Yes,No,No,No,Don't know,Yes,Very difficult,No,No,6.6,10,Low,1
+28,Female,No,Sometimes,6-25,Yes,Yes,Yes,Not sure,No,Don't know,Don't know,Don't know,Don't know,No,6.6,9,Moderate,0
+37,Female,Yes,Never,500-1000,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very difficult,No,No,8.1,1,High,0
+33,Male,No,Sometimes,1-5,No,No,No,No,Yes,Yes,Don't know,Don't know,Don't know,No,7.5,5,Low,0
+21,Male,No,Sometimes,26-100,No,Yes,Don't know,No,No,Don't know,Don't know,Very easy,No,Yes,6.7,8,Low,1
+23,Male,Yes,Sometimes,26-100,Yes,Yes,Don't know,No,No,Yes,Yes,Very easy,No,No,7.3,1,Low,0
+39,Female,Yes,Often,1000+,No,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,No,No,9.4,7,Low,1
+43,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,Not sure,Don't know,Yes,Yes,Very difficult,Don't know,No,5.9,2,Moderate,1
+20,Female,No,Sometimes,100-500,No,Yes,Yes,Yes,No,No,Yes,Very easy,Yes,No,6.0,7,High,0
+58,Male,Yes,Sometimes,1-5,No,Yes,Don't know,Yes,Yes,Yes,Don't know,Don't know,Don't know,No,7.8,7,Moderate,1
+59,Female,Yes,Never,6-25,No,Yes,Yes,Yes,No,No,Yes,Somewhat difficult,Don't know,No,9.5,9,High,1
+31,Male,Yes,Rarely,6-25,No,Yes,Yes,Not sure,Don't know,Don't know,Yes,Don't know,Don't know,Yes,7.0,6,Moderate,1
+28,Male,No,Sometimes,500-1000,Yes,Yes,Yes,No,Yes,No,No,Somewhat easy,Don't know,No,4.6,4,Moderate,0
+35,Male,No,Rarely,6-25,Yes,Yes,Yes,No,No,No,Don't know,Somewhat easy,No,No,7.3,7,High,0
+29,Female,No,Rarely,6-25,No,Yes,Don't know,Yes,No,Yes,Yes,Somewhat difficult,Don't know,Yes,6.1,7,Low,0
+40,Female,No,Often,6-25,No,No,No,Not sure,Yes,No,No,Very difficult,Don't know,No,7.4,4,High,0
+29,Male,Yes,Sometimes,1-5,Yes,Yes,Yes,Not sure,No,No,Don't know,Somewhat easy,Don't know,No,5.0,2,Moderate,1
+30,Female,No,Sometimes,6-25,Yes,No,Yes,No,Yes,No,Yes,Don't know,Yes,No,4.9,9,Low,1
+42,Female,Yes,Often,1000+,No,Yes,Yes,Yes,Don't know,No,Yes,Very difficult,No,No,6.4,8,Moderate,1
+62,Male,No,Sometimes,26-100,Yes,No,Yes,Yes,No,No,Don't know,Very easy,No,No,8.9,5,Low,1
+36,Male,No,Rarely,26-100,Yes,No,Yes,No,No,Don't know,Don't know,Very easy,No,No,5.0,5,Low,0
+63,Male,No,Rarely,100-500,No,Yes,No,No,No,No,Don't know,Somewhat easy,No,No,6.4,1,Low,0
+53,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,Yes,No,No,Yes,Somewhat easy,Yes,No,4.9,9,High,1
+62,Female,Yes,Sometimes,1-5,Yes,Yes,Yes,No,No,No,Don't know,Somewhat difficult,No,No,7.2,10,Moderate,1
+25,Female,No,Rarely,6-25,No,No,Yes,Yes,Yes,No,Don't know,Very easy,No,No,7.1,8,Low,1
+46,Female,Yes,Sometimes,6-25,No,Yes,No,No,No,Don't know,Yes,Somewhat difficult,Yes,No,4.9,5,Low,1
+49,Male,Yes,Never,26-100,No,Yes,No,No,Yes,Yes,Yes,Somewhat difficult,No,No,8.5,10,Moderate,0
+61,Male,No,Sometimes,6-25,Yes,Yes,No,Yes,No,No,Don't know,Somewhat easy,Don't know,No,4.3,6,Low,1
+35,Female,Yes,Sometimes,1-5,Yes,No,No,No,Yes,Don't know,No,Somewhat easy,No,No,8.8,10,Moderate,1
+23,Female,No,Sometimes,26-100,No,Yes,No,Yes,No,Don't know,Don't know,Somewhat easy,Yes,Yes,8.6,10,Moderate,1
+35,Female,No,Often,500-1000,No,Yes,Yes,Yes,Yes,No,Don't know,Very easy,Yes,Yes,7.2,8,Moderate,1
+36,Female,No,Sometimes,100-500,Yes,Yes,Don't know,Not sure,Don't know,No,Don't know,Somewhat difficult,No,No,8.0,6,Low,0
+39,Female,Yes,Often,100-500,No,Yes,Yes,Yes,No,No,Don't know,Don't know,Don't know,No,6.6,10,Moderate,1
+54,Male,No,Often,100-500,Yes,Yes,Yes,Yes,No,Don't know,Yes,Somewhat easy,No,No,4.8,4,Low,1
+49,Male,Yes,Sometimes,6-25,Yes,Yes,No,Yes,Don't know,No,Yes,Somewhat easy,Yes,No,7.1,3,Low,1
+58,Female,No,Sometimes,100-500,Yes,Yes,Yes,Yes,No,No,Don't know,Somewhat easy,No,No,4.8,7,Low,1
+20,Female,Yes,Never,1-5,Yes,No,Don't know,Yes,Don't know,Yes,Don't know,Somewhat easy,Don't know,No,6.8,2,Low,0
+45,Male,No,Sometimes,26-100,Yes,Yes,Yes,Yes,Yes,No,Don't know,Somewhat easy,Yes,No,5.2,7,High,1
+27,Male,No,Sometimes,26-100,No,Yes,Don't know,No,No,No,Don't know,Somewhat difficult,No,No,8.1,1,Moderate,0
+52,Female,No,Rarely,1-5,No,Yes,Don't know,Yes,No,Don't know,Don't know,Very easy,No,No,7.3,10,Moderate,0
+46,Male,No,Rarely,100-500,No,Yes,Don't know,No,Don't know,No,Yes,Don't know,Yes,No,7.7,5,Moderate,0
+32,Male,No,Often,500-1000,Yes,Yes,Don't know,Yes,No,Don't know,Don't know,Very easy,Yes,No,7.2,9,Low,1
+50,Male,No,Often,6-25,Yes,Yes,Don't know,Yes,Don't know,No,No,Don't know,No,No,9.2,1,Low,1
+24,Female,No,Sometimes,100-500,Yes,Yes,No,Yes,No,No,Yes,Don't know,Yes,No,8.1,8,Moderate,1
+29,Female,No,Rarely,1-5,Yes,Yes,Yes,Not sure,No,Don't know,Yes,Somewhat easy,Yes,No,9.0,9,Low,0
+47,Male,No,Never,26-100,No,Yes,Yes,No,No,No,Don't know,Very easy,No,No,5.6,9,Moderate,0
+38,Female,No,Never,26-100,No,No,No,No,Yes,No,Don't know,Somewhat easy,Yes,No,6.1,8,Low,0
+48,Male,No,Rarely,26-100,No,Yes,Don't know,Yes,Don't know,Don't know,Yes,Somewhat difficult,No,No,3.6,4,High,0
+41,Male,No,Never,500-1000,Yes,No,No,Not sure,Don't know,No,Yes,Very difficult,Yes,No,6.3,7,High,0
+37,Female,Yes,Never,500-1000,Yes,Yes,Don't know,Yes,No,Yes,Don't know,Somewhat easy,No,No,6.8,1,Low,0
+54,Female,Yes,Often,100-500,No,Yes,Don't know,Yes,Yes,No,Don't know,Somewhat easy,Don't know,No,7.4,7,Moderate,1
+21,Female,Yes,Sometimes,6-25,Yes,Yes,Yes,No,Yes,No,Don't know,Very difficult,No,No,6.1,6,Low,1
+45,Female,Yes,Rarely,500-1000,No,No,Yes,Yes,No,Don't know,Don't know,Don't know,No,Yes,7.8,5,Moderate,1
+61,Male,Yes,Never,1-5,No,Yes,Yes,Not sure,Yes,Yes,Don't know,Somewhat difficult,Yes,No,7.7,1,Low,0
+37,Male,No,Sometimes,500-1000,Yes,Yes,Yes,Yes,No,Don't know,Yes,Very difficult,No,No,6.2,8,Low,1
+41,Male,Yes,Never,6-25,No,Yes,No,Not sure,No,Yes,No,Somewhat difficult,Yes,Yes,5.6,10,Low,1
+49,Male,No,Often,1-5,No,Yes,Don't know,No,No,No,Yes,Somewhat difficult,Yes,No,6.9,1,High,0
+58,Male,Yes,Rarely,26-100,Yes,Yes,No,No,Yes,No,Don't know,Somewhat difficult,Don't know,No,6.9,1,Moderate,0
+53,Non-Binary/Other,Yes,Rarely,6-25,No,Yes,Yes,Yes,No,Don't know,Yes,Somewhat difficult,Don't know,No,6.0,3,Low,0
+51,Male,No,Rarely,6-25,Yes,Yes,Yes,Yes,No,Yes,Don't know,Somewhat easy,No,No,6.5,8,Moderate,0
+53,Female,No,Never,6-25,Yes,No,Yes,Not sure,No,Don't know,Yes,Somewhat difficult,Yes,No,5.0,8,Low,0
+19,Female,Yes,Sometimes,1-5,No,Yes,No,Yes,No,No,No,Somewhat difficult,Don't know,No,7.7,7,Low,1
+32,Female,No,Sometimes,6-25,No,Yes,Yes,No,No,Don't know,Yes,Somewhat easy,Yes,Yes,7.7,5,High,0
+51,Male,No,Sometimes,1-5,Yes,Yes,Yes,Not sure,No,Don't know,Yes,Somewhat easy,Don't know,No,6.9,8,Low,1
+53,Male,Yes,Never,26-100,Yes,No,Yes,Yes,Don't know,No,Yes,Somewhat difficult,No,No,7.8,2,Moderate,0
+23,Male,Yes,Sometimes,1-5,No,No,Yes,No,No,Don't know,Don't know,Somewhat difficult,No,No,7.0,8,Low,1
+56,Male,No,Sometimes,26-100,No,No,Don't know,No,Don't know,No,No,Very easy,No,Yes,8.9,2,Low,0
+59,Female,No,Often,6-25,No,Yes,Yes,Yes,No,Don't know,Don't know,Very difficult,Don't know,No,5.1,10,Moderate,1
+29,Male,No,Rarely,1000+,Yes,No,Yes,Yes,No,No,No,Don't know,Don't know,No,7.1,5,High,0
+20,Male,No,Rarely,500-1000,No,Yes,Yes,No,Yes,Yes,Don't know,Somewhat easy,No,No,8.0,4,Moderate,0
+62,Female,Yes,Sometimes,6-25,Yes,Yes,Yes,Yes,No,No,Don't know,Very easy,Don't know,No,8.7,1,Low,1
+35,Male,No,Sometimes,100-500,No,Yes,No,No,No,No,Don't know,Don't know,No,No,7.8,5,Moderate,0
+57,Female,Yes,Sometimes,100-500,Yes,Yes,No,Yes,No,No,No,Don't know,Don't know,No,5.5,7,High,1
+38,Female,No,Rarely,1000+,No,No,Yes,Not sure,No,No,Yes,Somewhat easy,Don't know,No,4.6,1,Low,0
+32,Female,No,Sometimes,26-100,Yes,Yes,No,Yes,No,No,Don't know,Very easy,Yes,No,6.6,2,Low,0
+50,Male,No,Often,1-5,No,Yes,Yes,No,No,No,Yes,Somewhat easy,No,No,7.3,9,Low,1
+52,Male,Yes,Sometimes,26-100,Yes,No,No,No,No,Yes,Don't know,Somewhat difficult,Don't know,No,8.0,5,Low,1
+43,Female,Yes,Often,26-100,Yes,No,Yes,Yes,No,Don't know,Yes,Very easy,Don't know,No,5.4,7,Moderate,1
+25,Male,No,Sometimes,26-100,No,Yes,Yes,Yes,Don't know,Don't know,Don't know,Somewhat easy,Yes,No,7.6,2,Low,0
+53,Non-Binary/Other,No,Often,6-25,No,Yes,No,Not sure,No,Don't know,Yes,Somewhat easy,Yes,No,3.3,7,Low,1
+47,Non-Binary/Other,No,Sometimes,500-1000,No,No,Don't know,Not sure,No,No,Don't know,Don't know,Don't know,No,5.8,7,Low,1
+40,Female,Yes,Rarely,1000+,Yes,Yes,No,Yes,No,No,Don't know,Somewhat easy,No,No,7.9,7,Moderate,1
+59,Male,No,Often,6-25,No,Yes,Yes,No,Don't know,Don't know,Yes,Somewhat easy,No,No,5.3,5,Moderate,1
+61,Male,Yes,Never,1-5,No,Yes,Yes,Yes,No,Don't know,Yes,Don't know,Yes,No,5.4,9,Moderate,1
+31,Female,No,Often,6-25,Yes,Yes,Don't know,Yes,No,Don't know,No,Somewhat easy,Don't know,No,6.1,2,Low,0
+31,Male,Yes,Sometimes,100-500,Yes,No,Yes,No,Yes,No,Don't know,Somewhat easy,Yes,No,7.0,4,Moderate,0
+19,Male,No,Never,26-100,No,Yes,Yes,Not sure,No,No,No,Very difficult,Yes,No,5.4,2,Low,0
+54,Male,Yes,Sometimes,26-100,No,Yes,Yes,Yes,No,Don't know,Yes,Somewhat easy,Yes,No,6.8,8,High,1
+22,Female,No,Often,26-100,No,Yes,Yes,Not sure,No,No,Don't know,Very difficult,Don't know,No,6.2,1,Low,0
+55,Female,No,Never,26-100,No,Yes,Yes,Yes,Don't know,No,No,Very easy,Don't know,Yes,8.3,9,Low,1
+62,Male,Yes,Sometimes,6-25,No,Yes,No,No,No,Don't know,Yes,Very easy,Don't know,No,6.2,5,Low,1
+58,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,No,No,No,Yes,Don't know,No,No,6.8,3,Low,1
+64,Female,Yes,Sometimes,100-500,No,Yes,Don't know,No,No,No,Don't know,Somewhat easy,Don't know,No,7.0,4,Low,1
+31,Non-Binary/Other,Yes,Rarely,1000+,No,Yes,Yes,No,No,No,Don't know,Somewhat difficult,Don't know,No,6.3,1,Moderate,0
+56,Male,No,Rarely,1000+,Yes,Yes,Yes,Yes,No,Don't know,Yes,Somewhat easy,Don't know,No,7.8,3,Moderate,0
+42,Male,No,Never,1000+,No,Yes,No,No,No,No,Don't know,Very easy,Don't know,No,8.1,8,Low,0
+37,Female,No,Sometimes,26-100,Yes,Yes,No,No,No,Don't know,Yes,Very difficult,No,No,6.2,2,Moderate,0
+19,Female,No,Sometimes,26-100,No,Yes,No,Yes,Yes,No,No,Somewhat easy,No,No,7.2,2,Moderate,0
+56,Female,No,Often,100-500,Yes,No,Don't know,Not sure,No,No,Don't know,Somewhat easy,Don't know,No,5.6,9,Low,1
+23,Female,Yes,Never,500-1000,Yes,Yes,Yes,Yes,No,No,Yes,Very easy,Don't know,No,7.5,5,Low,1
+34,Male,Yes,Sometimes,1-5,Yes,Yes,Don't know,No,No,No,Don't know,Somewhat easy,No,No,7.1,5,Low,1
+42,Male,No,Never,6-25,No,Yes,No,Yes,No,No,Don't know,Very difficult,Yes,No,6.3,1,High,0
+45,Female,No,Never,1-5,Yes,No,Yes,Yes,Yes,No,Don't know,Very difficult,No,No,7.2,6,Moderate,0
+19,Female,Yes,Sometimes,26-100,No,Yes,Don't know,Yes,Yes,Yes,Yes,Somewhat difficult,No,No,7.6,8,Low,1
+52,Female,Yes,Sometimes,6-25,No,No,No,No,No,No,Yes,Somewhat difficult,Yes,No,8.4,6,Low,1
+54,Female,No,Sometimes,6-25,No,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,Don't know,No,7.3,7,Moderate,0
+22,Male,No,Often,1-5,Yes,No,Yes,Yes,No,Don't know,Yes,Somewhat easy,No,No,8.0,4,Moderate,0
+18,Male,Yes,Sometimes,6-25,No,No,Yes,Yes,No,No,Don't know,Somewhat difficult,No,No,9.3,2,Moderate,1
+57,Female,No,Often,500-1000,Yes,Yes,No,Yes,Don't know,Yes,Yes,Somewhat easy,Don't know,No,5.5,1,Low,1
+29,Female,No,Often,6-25,No,Yes,Yes,No,No,Yes,No,Somewhat easy,No,No,8.3,6,High,0
+53,Female,Yes,Sometimes,26-100,Yes,Yes,Yes,No,Yes,No,Yes,Don't know,Yes,No,5.7,9,Moderate,1
+62,Female,Yes,Sometimes,26-100,No,Yes,Yes,Yes,No,Yes,Don't know,Very easy,No,No,5.9,10,Low,1
+40,Female,No,Sometimes,500-1000,No,Yes,No,Yes,Yes,No,Don't know,Very easy,Yes,No,6.8,5,Moderate,0
+64,Male,No,Never,1-5,No,Yes,Don't know,No,Don't know,Yes,Yes,Somewhat difficult,Yes,Yes,6.0,2,Low,0
+48,Male,Yes,Sometimes,1000+,No,Yes,No,Yes,Yes,Don't know,Don't know,Somewhat difficult,Yes,No,5.7,1,Low,1
+28,Male,No,Never,26-100,Yes,Yes,Yes,Yes,No,Don't know,No,Somewhat easy,Yes,No,6.7,3,Moderate,0
+27,Male,No,Sometimes,1000+,Yes,Yes,Don't know,Yes,Yes,Don't know,Yes,Somewhat easy,No,No,6.4,4,Low,0
+20,Male,No,Sometimes,500-1000,No,Yes,No,No,Don't know,No,Don't know,Don't know,No,No,5.9,7,Moderate,1
+31,Male,No,Never,6-25,No,Yes,Don't know,No,No,No,Don't know,Somewhat difficult,Don't know,No,5.6,9,Low,1
+33,Male,No,Rarely,1-5,Yes,No,Yes,No,Don't know,No,Yes,Very difficult,No,No,8.7,8,Moderate,0
+27,Male,No,Often,6-25,No,Yes,Yes,Yes,Yes,No,Yes,Very easy,Don't know,No,5.2,9,Low,1
+46,Female,No,Sometimes,26-100,No,No,No,No,Yes,No,Don't know,Somewhat easy,No,Yes,6.6,7,Moderate,0
+27,Male,No,Rarely,6-25,No,Yes,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,Don't know,No,8.3,10,Low,0
+29,Male,No,Sometimes,6-25,Yes,Yes,No,Not sure,No,Don't know,Don't know,Very easy,No,No,7.9,8,Low,1
+47,Female,No,Sometimes,26-100,Yes,Yes,Don't know,No,Don't know,No,Yes,Very easy,No,No,7.1,8,Moderate,0
+58,Male,Yes,Sometimes,1-5,Yes,Yes,Don't know,No,Yes,No,Don't know,Somewhat easy,Yes,Yes,6.0,1,Low,1
+18,Male,No,Often,1-5,No,No,Don't know,Yes,Yes,No,Yes,Somewhat easy,No,Yes,6.8,9,Low,1
+22,Male,No,Sometimes,26-100,No,Yes,No,Yes,No,No,Don't know,Somewhat difficult,No,No,5.3,2,Low,1
+37,Female,Yes,Rarely,1-5,No,Yes,Yes,No,Yes,Don't know,Yes,Very difficult,No,No,6.4,7,High,0
+25,Male,No,Sometimes,6-25,No,No,Yes,No,Yes,No,No,Very easy,Don't know,No,6.4,10,Low,1
+60,Female,No,Often,26-100,No,Yes,Yes,Yes,Yes,No,No,Somewhat easy,Yes,No,6.5,10,Moderate,1
+29,Male,Yes,Never,26-100,No,No,No,Not sure,Yes,No,Don't know,Very easy,Yes,No,5.8,5,Moderate,1
+18,Male,No,Rarely,500-1000,No,No,Yes,Not sure,No,Yes,Don't know,Somewhat easy,No,No,4.6,4,Low,0
+37,Male,Yes,Rarely,26-100,Yes,Yes,Yes,No,Yes,No,No,Somewhat easy,Don't know,No,8.4,1,Moderate,0
+45,Male,Yes,Sometimes,26-100,No,Yes,No,Not sure,No,Don't know,Don't know,Somewhat easy,No,No,8.1,1,High,0
+60,Female,No,Sometimes,26-100,No,Yes,No,Yes,Don't know,Don't know,Don't know,Don't know,No,No,7.9,3,Moderate,0
+54,Female,Yes,Sometimes,100-500,Yes,Yes,Don't know,Yes,No,No,Yes,Very difficult,Yes,No,7.3,1,High,1
+64,Non-Binary/Other,No,Often,500-1000,Yes,Yes,No,Yes,No,No,Don't know,Somewhat difficult,No,No,7.0,8,Low,1
+54,Male,No,Sometimes,500-1000,Yes,No,No,No,Yes,Yes,Don't know,Don't know,Don't know,No,5.9,3,Moderate,0
+29,Male,No,Never,26-100,No,Yes,No,Yes,No,No,Yes,Somewhat difficult,Don't know,No,6.0,10,Low,0
+54,Female,No,Rarely,1-5,No,Yes,Don't know,Not sure,No,Don't know,Yes,Very difficult,Yes,No,8.7,2,Low,0
+61,Male,Yes,Rarely,6-25,No,Yes,No,Yes,No,No,Yes,Somewhat easy,No,No,9.0,6,Moderate,1
+45,Male,No,Rarely,1-5,No,Yes,Don't know,Yes,Yes,Don't know,Yes,Somewhat easy,No,No,6.6,4,Moderate,0
+64,Male,Yes,Sometimes,1000+,Yes,Yes,Don't know,Not sure,Don't know,No,No,Somewhat difficult,Yes,No,6.8,4,Low,1
+32,Male,No,Often,26-100,Yes,No,Don't know,Yes,Yes,Yes,Don't know,Very easy,Don't know,No,7.8,2,Low,0
+23,Non-Binary/Other,No,Rarely,100-500,Yes,Yes,Yes,Yes,No,Yes,Don't know,Somewhat difficult,No,No,6.9,2,Moderate,0
+61,Female,Yes,Sometimes,6-25,No,Yes,Yes,No,Don't know,Yes,Yes,Don't know,No,No,7.0,6,Moderate,1
+37,Female,No,Sometimes,100-500,Yes,Yes,Yes,Yes,No,No,Don't know,Somewhat difficult,Don't know,No,6.7,5,Low,1
+31,Male,No,Rarely,6-25,No,Yes,Yes,Yes,No,No,Don't know,Very easy,No,No,5.6,9,Low,1
+19,Male,No,Never,1-5,No,Yes,Yes,Yes,Don't know,No,Don't know,Somewhat easy,Don't know,No,6.3,4,Moderate,0
+26,Male,No,Sometimes,6-25,No,No,Yes,No,No,No,Yes,Very difficult,Don't know,No,6.6,5,Moderate,0
+54,Male,Yes,Never,26-100,Yes,Yes,Yes,Not sure,Yes,No,Don't know,Don't know,Don't know,No,3.5,1,Low,0
+37,Male,No,Often,26-100,No,No,No,Not sure,Don't know,Yes,Don't know,Somewhat easy,Yes,No,6.9,2,Low,0
+43,Female,Yes,Never,500-1000,No,Yes,No,Yes,No,Yes,Don't know,Very difficult,Don't know,No,9.8,3,Low,0
+46,Female,No,Rarely,1-5,Yes,Yes,Yes,Yes,Don't know,No,No,Very difficult,Don't know,No,6.2,5,High,0
+18,Male,No,Sometimes,26-100,No,No,No,No,Yes,No,Yes,Very easy,Yes,No,6.8,5,Moderate,0
+52,Female,No,Often,26-100,No,Yes,No,Not sure,No,No,Don't know,Very difficult,No,No,5.7,4,Low,1
+23,Female,No,Never,6-25,Yes,Yes,No,Yes,No,Don't know,No,Somewhat easy,Yes,No,5.4,10,Moderate,0
+54,Male,Yes,Never,100-500,Yes,Yes,Don't know,Yes,Don't know,No,Don't know,Somewhat difficult,Don't know,No,6.4,3,Low,0
+22,Female,No,Never,100-500,Yes,No,Yes,No,No,No,Don't know,Somewhat easy,Don't know,No,7.6,9,Low,0
+50,Male,No,Never,100-500,No,No,Yes,Not sure,Yes,Don't know,No,Somewhat difficult,Don't know,No,6.5,1,High,0
+31,Male,Yes,Rarely,500-1000,Yes,Yes,Yes,Yes,No,Don't know,Don't know,Somewhat difficult,Don't know,No,6.3,6,High,0
+29,Male,No,Sometimes,100-500,Yes,Yes,Yes,Yes,Yes,No,Yes,Somewhat easy,No,No,7.4,7,Moderate,0
+59,Female,Yes,Rarely,6-25,Yes,No,No,Yes,No,No,Yes,Don't know,Yes,No,7.1,10,Moderate,1
+37,Male,No,Never,100-500,No,Yes,Yes,Yes,Don't know,No,Don't know,Very difficult,Yes,No,7.2,4,Low,0
+41,Male,No,Sometimes,6-25,No,No,Yes,No,No,Don't know,Don't know,Very difficult,Yes,No,8.3,10,High,0
+60,Male,No,Rarely,6-25,No,Yes,Yes,No,No,No,No,Somewhat easy,No,No,8.2,3,Moderate,0
+51,Male,Yes,Rarely,1-5,No,No,Yes,No,Yes,No,Don't know,Very easy,Don't know,No,8.7,8,Low,1
+42,Female,No,Rarely,100-500,No,Yes,No,Yes,No,Don't know,Yes,Somewhat easy,Don't know,No,5.2,9,Moderate,1
+46,Female,No,Often,100-500,Yes,No,No,Yes,No,Don't know,No,Don't know,No,No,7.9,1,High,0
+56,Male,No,Never,6-25,Yes,Yes,Yes,Yes,No,No,No,Very easy,Don't know,No,8.9,10,High,0
+48,Male,No,Often,100-500,No,Yes,Yes,Yes,Yes,Yes,Yes,Don't know,No,No,4.7,9,Moderate,1
+64,Male,Yes,Sometimes,500-1000,Yes,Yes,Yes,Not sure,No,No,Don't know,Very difficult,No,Yes,6.8,7,Moderate,1
+60,Male,No,Never,1-5,Yes,Yes,Yes,Yes,Yes,Don't know,Don't know,Somewhat difficult,Don't know,Yes,6.1,1,Low,0
+40,Male,No,Often,6-25,No,Yes,Don't know,Yes,No,No,Don't know,Somewhat difficult,No,No,6.8,7,Moderate,1
+61,Male,No,Rarely,100-500,Yes,Yes,Yes,Yes,Yes,Yes,Don't know,Somewhat difficult,Don't know,No,8.3,5,Moderate,0
+55,Male,No,Never,6-25,Yes,No,No,No,Don't know,Yes,Yes,Somewhat difficult,Don't know,Yes,5.0,10,Low,1
+37,Female,No,Sometimes,26-100,No,Yes,Don't know,No,Yes,No,No,Somewhat easy,Don't know,No,7.1,7,Moderate,0
+40,Female,No,Sometimes,1-5,No,Yes,Yes,Not sure,No,Yes,Don't know,Very difficult,Yes,No,6.1,9,High,0
+62,Male,No,Sometimes,26-100,Yes,Yes,Yes,Yes,No,Yes,Don't know,Somewhat difficult,Yes,No,8.3,8,Low,1
+33,Male,Yes,Never,100-500,No,Yes,Don't know,No,No,No,Don't know,Very difficult,No,No,7.3,6,Moderate,0
+59,Female,Yes,Sometimes,26-100,No,Yes,Don't know,Yes,No,Yes,Yes,Very difficult,Don't know,No,6.6,2,Moderate,0
+25,Male,Yes,Sometimes,100-500,No,Yes,No,Yes,No,Yes,No,Very easy,Don't know,No,5.9,8,Moderate,1
+38,Female,Yes,Rarely,500-1000,Yes,No,No,Not sure,No,Don't know,Yes,Very easy,No,No,10.3,4,Moderate,0
+18,Female,No,Rarely,100-500,Yes,Yes,Don't know,Yes,No,Don't know,Yes,Very difficult,Don't know,Yes,7.2,8,Low,1
+25,Male,No,Never,26-100,No,Yes,Yes,No,Yes,No,No,Somewhat easy,No,No,5.0,7,Moderate,0
+46,Male,No,Never,1-5,No,Yes,Don't know,Yes,No,Yes,Don't know,Somewhat difficult,No,No,5.7,4,Low,0
+49,Female,No,Often,26-100,No,Yes,Yes,No,No,No,Yes,Somewhat easy,Don't know,Yes,7.3,8,Moderate,1
+55,Male,No,Rarely,1-5,Yes,Yes,No,Not sure,Yes,No,Don't know,Very easy,Don't know,No,5.9,2,Moderate,0
+22,Female,No,Often,100-500,Yes,Yes,Don't know,Not sure,Yes,Yes,Don't know,Very easy,Yes,No,6.0,9,Low,1
+64,Female,No,Rarely,6-25,No,Yes,Don't know,Not sure,Don't know,Yes,Yes,Very difficult,No,No,8.1,6,Low,0
+39,Male,No,Sometimes,26-100,Yes,No,Yes,No,Don't know,Yes,Don't know,Somewhat difficult,No,No,8.0,7,Low,0
+64,Male,No,Rarely,6-25,No,Yes,Yes,Yes,No,No,Yes,Somewhat easy,Yes,No,6.1,10,Low,1
+51,Female,Yes,Rarely,100-500,Yes,Yes,No,No,No,Don't know,Don't know,Don't know,Don't know,No,8.3,1,Low,0
+18,Male,No,Rarely,500-1000,Yes,Yes,No,No,No,Don't know,Don't know,Very easy,No,No,5.9,3,Moderate,0
+43,Male,No,Rarely,6-25,No,Yes,No,Yes,No,No,Don't know,Somewhat easy,Yes,No,9.0,10,High,0
+60,Female,No,Sometimes,500-1000,No,Yes,Don't know,No,Yes,No,Don't know,Somewhat difficult,Yes,No,7.5,5,High,0
+27,Male,Yes,Often,6-25,Yes,No,Don't know,Not sure,Don't know,No,Yes,Very difficult,Don't know,No,7.2,7,High,1
+47,Non-Binary/Other,No,Sometimes,26-100,Yes,Yes,Yes,No,Yes,No,Don't know,Somewhat easy,Don't know,No,6.3,1,Moderate,0
+35,Female,No,Rarely,500-1000,No,No,Yes,Yes,Don't know,No,Don't know,Don't know,Don't know,No,6.0,9,Low,1
+34,Male,Yes,Never,6-25,Yes,No,Yes,Not sure,No,No,Don't know,Don't know,Yes,No,3.8,5,Moderate,1
+43,Male,No,Never,1000+,No,Yes,No,Yes,No,Don't know,Don't know,Very easy,Don't know,No,6.4,3,Moderate,0
+25,Male,No,Sometimes,1-5,No,No,No,Yes,Yes,No,Don't know,Very easy,No,Yes,6.8,7,Low,1
+64,Male,No,Sometimes,1-5,Yes,Yes,No,No,Don't know,Don't know,Don't know,Very difficult,No,No,4.4,10,Moderate,1
+57,Male,Yes,Often,500-1000,No,Yes,Yes,Yes,No,No,Yes,Somewhat easy,Don't know,No,7.9,8,Moderate,1
+29,Female,No,Never,1-5,Yes,No,Yes,No,No,No,No,Very easy,Yes,Yes,6.6,10,High,0
+44,Male,No,Sometimes,1000+,No,Yes,Yes,Yes,No,Yes,Don't know,Very difficult,No,Yes,8.4,10,Moderate,1
+25,Male,No,Sometimes,1000+,Yes,Yes,No,Yes,Yes,No,Don't know,Somewhat easy,Yes,No,5.9,3,High,0
+42,Female,Yes,Sometimes,1-5,No,Yes,Yes,Yes,No,Don't know,Don't know,Somewhat easy,No,No,8.4,7,Low,1
+63,Male,No,Sometimes,26-100,Yes,Yes,Yes,Not sure,No,No,Yes,Very easy,Yes,No,6.2,7,Low,0
+21,Female,No,Sometimes,6-25,Yes,No,Yes,No,No,Yes,No,Somewhat difficult,Don't know,No,6.7,4,High,0
+50,Male,No,Sometimes,26-100,No,Yes,No,Yes,No,Yes,Don't know,Somewhat easy,No,No,7.1,10,Low,1
+18,Male,No,Never,1-5,No,Yes,Yes,Yes,No,No,Don't know,Very easy,No,No,6.7,9,Low,0
+36,Female,Yes,Sometimes,6-25,No,Yes,Don't know,Yes,No,No,Don't know,Somewhat easy,Don't know,No,7.2,1,Moderate,1
+48,Female,No,Never,6-25,Yes,Yes,No,No,No,No,Yes,Somewhat difficult,Don't know,No,4.3,1,High,0
+33,Female,Yes,Sometimes,26-100,No,Yes,No,Yes,No,Don't know,Yes,Don't know,No,No,6.6,5,Low,1
+31,Female,Yes,Rarely,1000+,Yes,Yes,No,No,Yes,No,No,Don't know,No,No,6.7,3,Low,0
+22,Female,Yes,Sometimes,100-500,Yes,Yes,Yes,No,Don't know,No,No,Somewhat easy,Yes,No,4.2,10,Moderate,1
+58,Male,No,Often,100-500,No,Yes,Yes,No,Don't know,Yes,Don't know,Somewhat difficult,Yes,No,7.6,9,Moderate,1
+43,Male,No,Often,26-100,Yes,No,Don't know,No,No,Yes,No,Very difficult,No,No,5.6,5,Low,1
+45,Female,No,Sometimes,100-500,No,Yes,No,No,No,No,Yes,Very difficult,Yes,No,8.0,7,High,0
+19,Female,Yes,Sometimes,6-25,No,No,Don't know,Yes,No,Don't know,No,Somewhat difficult,No,Yes,6.9,1,Moderate,1
+23,Non-Binary/Other,No,Sometimes,100-500,No,No,No,No,No,No,No,Very easy,Yes,No,6.1,2,High,0
+26,Male,Yes,Sometimes,1000+,No,No,Yes,No,No,No,Don't know,Somewhat difficult,No,Yes,8.1,4,Low,1
+50,Male,No,Often,6-25,No,No,Yes,Yes,Yes,Yes,Yes,Very easy,No,No,9.0,9,Moderate,1
+58,Female,No,Rarely,26-100,Yes,Yes,No,Not sure,No,Don't know,Yes,Very easy,Yes,No,6.9,5,High,0
+42,Male,Yes,Often,100-500,No,Yes,Yes,Yes,No,Don't know,Don't know,Somewhat difficult,No,No,8.6,5,Moderate,1
+30,Female,No,Often,500-1000,Yes,Yes,Yes,Yes,Yes,No,Yes,Don't know,No,Yes,6.6,9,Low,1
+26,Female,Yes,Sometimes,100-500,Yes,Yes,Don't know,Yes,No,Yes,Don't know,Somewhat easy,No,No,8.1,8,High,1
+30,Male,Yes,Rarely,6-25,No,Yes,Yes,Not sure,No,No,No,Somewhat difficult,No,No,6.3,2,Moderate,0
+48,Female,No,Never,6-25,No,Yes,Yes,No,No,Don't know,Don't know,Somewhat easy,Don't know,No,9.2,7,Moderate,0
+58,Female,No,Often,1-5,No,No,Don't know,Not sure,No,No,Yes,Don't know,Yes,Yes,8.2,1,Low,1
+28,Male,No,Never,100-500,Yes,Yes,Don't know,Yes,Don't know,No,Yes,Somewhat difficult,Yes,No,7.4,10,Moderate,0
+21,Female,Yes,Often,1-5,No,No,Yes,No,No,Yes,Don't know,Very easy,Yes,No,3.5,9,High,1
+51,Male,No,Sometimes,500-1000,Yes,Yes,Don't know,Yes,No,Yes,Yes,Somewhat easy,No,No,7.4,3,Moderate,0
+55,Female,No,Rarely,1-5,No,Yes,Don't know,Not sure,Yes,Yes,Don't know,Somewhat easy,Don't know,No,5.2,2,Low,0
+63,Male,No,Often,6-25,No,Yes,Yes,Yes,Yes,Don't know,Yes,Very easy,Yes,No,7.3,4,Low,0
+21,Female,No,Sometimes,26-100,No,No,Yes,Yes,No,No,Don't know,Very easy,No,No,8.5,4,Low,0
+55,Male,No,Sometimes,100-500,Yes,Yes,Yes,Yes,No,Don't know,Don't know,Somewhat difficult,No,No,7.7,3,Low,0
+36,Male,Yes,Sometimes,1-5,Yes,No,No,Not sure,No,Yes,Yes,Somewhat easy,Don't know,No,7.9,2,Moderate,0
+23,Female,Yes,Rarely,26-100,Yes,No,Yes,No,No,Don't know,Yes,Somewhat difficult,Don't know,No,6.3,5,Low,0
+51,Male,No,Sometimes,26-100,No,No,Don't know,No,No,Don't know,Don't know,Very easy,No,No,4.8,4,Low,0
+35,Male,Yes,Rarely,6-25,No,Yes,No,No,No,No,Don't know,Somewhat difficult,No,No,5.8,5,Low,1
+30,Female,No,Often,1-5,Yes,No,No,Not sure,No,Don't know,Yes,Somewhat easy,Don't know,No,6.4,8,Moderate,1
+58,Female,No,Often,100-500,No,No,Don't know,Not sure,Don't know,No,No,Very easy,Don't know,No,6.8,2,Moderate,0
+40,Male,Yes,Rarely,26-100,No,Yes,Don't know,No,No,Yes,Yes,Somewhat easy,No,No,8.4,9,Moderate,1
+36,Female,Yes,Sometimes,1-5,No,Yes,Yes,Yes,Yes,No,Yes,Very easy,No,No,7.7,10,High,1
+62,Male,Yes,Sometimes,100-500,No,Yes,Yes,Yes,No,Don't know,Don't know,Very difficult,No,No,9.7,1,Low,1
+28,Male,No,Rarely,1000+,No,Yes,No,Not sure,No,Don't know,Don't know,Somewhat difficult,No,No,5.5,8,Moderate,0
+18,Male,No,Often,26-100,Yes,Yes,Yes,No,No,No,Don't know,Somewhat easy,No,No,8.3,5,Low,1
+41,Female,No,Never,26-100,Yes,No,Yes,Yes,Yes,No,Yes,Very easy,Yes,Yes,7.9,2,Low,0
+24,Female,Yes,Rarely,500-1000,Yes,Yes,No,No,No,No,Yes,Somewhat easy,Don't know,No,6.6,8,Moderate,1
+42,Female,Yes,Sometimes,1000+,No,Yes,Don't know,Not sure,Yes,Don't know,Don't know,Somewhat easy,No,No,5.6,5,Moderate,1
+38,Female,No,Sometimes,100-500,No,No,Yes,Yes,No,No,Yes,Somewhat difficult,Don't know,No,6.0,10,Low,1
+32,Male,Yes,Sometimes,26-100,No,Yes,No,No,No,No,No,Very easy,No,No,5.9,10,Low,1
+18,Male,No,Sometimes,26-100,Yes,No,Yes,Not sure,No,No,Yes,Very easy,Don't know,Yes,9.0,3,Moderate,0
+29,Male,Yes,Sometimes,100-500,No,Yes,No,No,No,Yes,Don't know,Somewhat easy,No,Yes,7.9,7,Moderate,1
+24,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,Yes,Yes,No,Yes,Somewhat easy,No,No,7.9,4,Low,1
+32,Male,No,Never,26-100,Yes,Yes,Don't know,Not sure,Yes,No,Yes,Very easy,No,Yes,6.9,10,Moderate,0
+38,Female,No,Rarely,100-500,No,Yes,Yes,Not sure,Don't know,No,Don't know,Somewhat easy,No,No,6.5,6,High,0
+36,Male,No,Rarely,26-100,No,Yes,No,Not sure,Yes,Don't know,Don't know,Somewhat easy,Don't know,No,7.2,10,Low,0
+46,Male,No,Rarely,26-100,No,No,Yes,No,Yes,Yes,Yes,Somewhat easy,Yes,No,6.9,8,Low,0
+42,Male,Yes,Sometimes,26-100,No,Yes,Yes,Yes,Don't know,Don't know,Don't know,Somewhat easy,No,No,6.7,1,Low,1
+50,Female,No,Rarely,1-5,Yes,No,No,Not sure,No,Yes,Yes,Somewhat difficult,Yes,No,7.3,2,Moderate,0
+49,Female,Yes,Rarely,26-100,Yes,Yes,Yes,Yes,No,Yes,No,Very easy,Don't know,No,5.4,8,Low,1
+52,Male,Yes,Rarely,100-500,Yes,Yes,Yes,Not sure,Yes,No,Don't know,Very easy,Yes,No,7.1,7,High,0
+61,Male,No,Often,6-25,No,Yes,Yes,Not sure,No,Don't know,Yes,Somewhat easy,No,Yes,6.7,10,Moderate,1
+55,Female,No,Often,6-25,No,Yes,No,No,No,Don't know,No,Somewhat easy,Yes,No,5.9,9,Low,1
+43,Male,No,Sometimes,1000+,Yes,No,No,Not sure,No,Yes,Don't know,Somewhat easy,No,No,7.6,2,Low,0
+28,Female,No,Often,6-25,Yes,No,Yes,Not sure,Yes,Yes,Don't know,Very difficult,Don't know,No,9.1,8,Moderate,1
+52,Female,No,Sometimes,6-25,Yes,No,No,Yes,No,No,Don't know,Don't know,Yes,Yes,8.5,6,Low,1
+25,Male,Yes,Sometimes,1000+,Yes,Yes,Yes,No,No,No,Yes,Somewhat easy,Don't know,No,6.4,1,High,0
+63,Male,Yes,Never,100-500,No,Yes,No,Yes,No,Don't know,Yes,Very difficult,Yes,Yes,7.7,4,Low,0
+31,Non-Binary/Other,No,Sometimes,26-100,Yes,Yes,Yes,No,No,Yes,No,Somewhat easy,No,No,7.9,2,Low,0
+27,Male,Yes,Sometimes,500-1000,No,No,No,Yes,Yes,No,Yes,Somewhat easy,No,Yes,7.0,7,Moderate,1
+19,Male,No,Sometimes,1-5,No,Yes,Yes,No,Yes,No,No,Don't know,No,No,6.8,9,Low,1
+63,Female,No,Sometimes,100-500,No,Yes,Don't know,Not sure,No,Don't know,Don't know,Very difficult,No,Yes,7.2,6,Moderate,0
+26,Female,Yes,Sometimes,26-100,Yes,Yes,Yes,Not sure,No,No,Yes,Don't know,No,No,10.1,4,Low,1
+20,Non-Binary/Other,No,Sometimes,100-500,Yes,Yes,Yes,Yes,Don't know,No,Yes,Very easy,Yes,No,7.1,5,Moderate,0
+38,Female,No,Often,26-100,No,Yes,Yes,No,No,Yes,Don't know,Very easy,No,No,5.2,1,Moderate,0
+43,Male,Yes,Rarely,26-100,Yes,Yes,Don't know,No,No,No,Yes,Somewhat easy,Yes,No,5.4,4,Moderate,0
+25,Male,No,Sometimes,26-100,Yes,No,No,Not sure,Don't know,No,Don't know,Somewhat difficult,Don't know,No,6.6,10,Moderate,0
+19,Female,No,Sometimes,26-100,No,No,No,No,Yes,Don't know,No,Very easy,Don't know,No,5.2,3,Low,0
+23,Male,Yes,Sometimes,100-500,No,Yes,Don't know,No,No,No,Don't know,Very difficult,Yes,No,6.6,9,Moderate,1
+45,Male,No,Sometimes,26-100,No,Yes,Don't know,Not sure,No,No,Don't know,Somewhat easy,Yes,No,9.7,6,Low,0
+46,Female,No,Never,26-100,Yes,Yes,No,Yes,Yes,No,Don't know,Somewhat easy,Yes,No,6.1,4,Moderate,0
+43,Male,Yes,Sometimes,26-100,No,No,Yes,Not sure,No,No,Yes,Somewhat difficult,Don't know,Yes,5.4,3,High,1
+42,Male,No,Rarely,26-100,Yes,No,Don't know,Not sure,No,No,Don't know,Somewhat difficult,Don't know,No,6.5,4,Low,0
+29,Male,Yes,Sometimes,100-500,Yes,No,Yes,Not sure,No,Yes,Yes,Very easy,No,No,6.7,8,Moderate,1
+22,Male,No,Sometimes,100-500,No,No,No,Yes,No,No,Yes,Don't know,No,Yes,5.5,5,Low,1
+51,Male,No,Sometimes,26-100,No,Yes,No,No,No,Yes,No,Somewhat easy,No,No,5.2,1,Moderate,0
+54,Male,Yes,Never,500-1000,No,No,No,Not sure,Yes,Yes,Yes,Very easy,No,No,8.6,5,Moderate,0
+32,Male,Yes,Sometimes,100-500,No,Yes,No,Yes,No,Yes,Yes,Very difficult,Don't know,No,7.5,8,Low,1
+61,Female,No,Rarely,26-100,No,Yes,No,No,No,Yes,Yes,Don't know,No,No,6.2,4,Moderate,0
+53,Female,No,Often,26-100,No,Yes,Don't know,Yes,No,Yes,Yes,Very difficult,Don't know,No,5.3,2,Low,1
+32,Female,No,Often,500-1000,No,Yes,Yes,Yes,Yes,No,Don't know,Very difficult,No,No,6.1,3,Moderate,0
+60,Non-Binary/Other,Yes,Often,26-100,No,Yes,Yes,No,Yes,No,Yes,Somewhat difficult,Yes,No,5.2,9,Moderate,1
+40,Male,No,Sometimes,100-500,No,Yes,No,No,No,No,Don't know,Don't know,No,Yes,6.0,7,Low,1
+23,Male,No,Sometimes,26-100,No,Yes,Don't know,Yes,Don't know,No,Don't know,Very easy,No,No,9.5,3,Moderate,0
+63,Female,No,Rarely,26-100,No,No,Yes,No,No,Don't know,No,Somewhat difficult,Don't know,Yes,7.1,5,Low,0
+61,Male,Yes,Rarely,6-25,Yes,Yes,Yes,No,No,Yes,Don't know,Somewhat difficult,No,No,6.0,3,Moderate,0
+60,Non-Binary/Other,No,Sometimes,26-100,No,Yes,Yes,No,Don't know,No,Don't know,Very easy,No,No,7.7,10,Moderate,0
+62,Male,No,Sometimes,1000+,Yes,Yes,Yes,No,Don't know,No,Yes,Somewhat easy,No,No,5.6,4,Moderate,0
+38,Non-Binary/Other,Yes,Often,26-100,No,Yes,Don't know,No,No,No,No,Somewhat easy,No,No,6.3,8,High,1
+40,Male,No,Rarely,26-100,Yes,Yes,No,No,No,Don't know,Don't know,Somewhat difficult,No,No,4.4,3,Low,0
+60,Female,Yes,Often,1000+,No,Yes,No,Yes,Yes,No,Don't know,Very easy,Don't know,No,8.5,3,Low,1
+33,Male,No,Sometimes,26-100,No,Yes,No,No,Don't know,No,Don't know,Very difficult,No,Yes,6.5,8,High,1
+64,Non-Binary/Other,No,Sometimes,26-100,Yes,No,No,No,No,No,Yes,Very easy,Yes,No,5.7,10,Low,1
+32,Male,Yes,Rarely,100-500,Yes,No,Yes,No,Don't know,No,Don't know,Somewhat easy,Don't know,No,7.6,10,Moderate,1
+42,Male,No,Never,100-500,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Don't know,Yes,No,5.4,7,High,0
+53,Non-Binary/Other,No,Sometimes,6-25,No,Yes,No,No,No,No,No,Somewhat easy,Yes,No,5.5,7,Moderate,1
+28,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,Yes,No,No,No,Somewhat easy,No,No,6.3,10,Low,1
+32,Female,No,Rarely,26-100,Yes,No,Yes,Not sure,No,No,No,Very easy,Yes,No,5.2,2,Low,0
+21,Female,No,Sometimes,6-25,Yes,Yes,Yes,Yes,Yes,Yes,Don't know,Somewhat difficult,Don't know,No,6.0,7,Low,0
+38,Male,No,Often,26-100,No,No,Yes,Not sure,No,Don't know,Don't know,Don't know,No,No,6.5,10,Low,1
+30,Female,Yes,Sometimes,26-100,Yes,No,Yes,No,No,Yes,Don't know,Don't know,No,No,6.7,10,Low,1
+39,Female,No,Often,6-25,No,No,No,No,No,Yes,Yes,Somewhat difficult,Yes,No,5.1,3,Moderate,0
+36,Female,No,Rarely,26-100,Yes,No,Yes,Yes,Yes,No,Don't know,Very easy,No,No,6.5,7,Low,0
+51,Male,Yes,Rarely,1-5,No,Yes,Don't know,Yes,No,No,Don't know,Somewhat easy,No,No,7.6,4,High,0
+31,Male,No,Sometimes,26-100,Yes,Yes,Yes,Yes,No,Don't know,No,Very easy,No,No,7.8,8,Moderate,1
+21,Female,No,Rarely,500-1000,No,No,No,Yes,Yes,No,Don't know,Somewhat easy,Don't know,No,6.2,8,High,0
+63,Female,No,Never,100-500,Yes,Yes,Don't know,No,No,Don't know,Don't know,Somewhat easy,Yes,No,6.6,6,Low,0
+44,Male,No,Rarely,6-25,No,Yes,Don't know,Yes,Don't know,No,Don't know,Somewhat easy,No,No,6.5,3,Moderate,0
+46,Female,No,Rarely,1-5,No,Yes,Don't know,No,No,Don't know,Yes,Somewhat difficult,No,No,5.0,6,Low,0
+64,Male,No,Rarely,6-25,No,Yes,Yes,Yes,No,Don't know,Don't know,Somewhat easy,No,No,6.1,6,Low,0
+45,Male,Yes,Rarely,26-100,No,No,Yes,Not sure,No,No,Don't know,Somewhat difficult,No,No,7.8,3,Moderate,0
+52,Male,No,Rarely,6-25,No,Yes,Yes,No,No,No,No,Don't know,Yes,No,7.9,4,Moderate,0
+25,Male,No,Never,26-100,No,Yes,Yes,Yes,Yes,Don't know,Don't know,Somewhat difficult,No,No,7.3,2,Low,0
+33,Female,No,Sometimes,6-25,No,No,Yes,No,Don't know,Yes,Yes,Somewhat difficult,Yes,No,3.3,1,Low,0
+59,Male,No,Sometimes,100-500,Yes,No,Don't know,Yes,No,No,Don't know,Somewhat difficult,No,No,5.8,2,Low,1
+53,Non-Binary/Other,No,Sometimes,6-25,No,Yes,No,Yes,No,Yes,Don't know,Somewhat easy,Don't know,No,7.4,7,Moderate,0
+47,Non-Binary/Other,No,Rarely,6-25,No,Yes,No,No,No,Yes,Don't know,Very easy,Yes,No,9.0,10,High,0
+35,Female,No,Rarely,100-500,Yes,Yes,Don't know,No,No,Yes,Don't know,Very easy,Don't know,No,6.8,5,Low,0
+19,Male,No,Sometimes,6-25,Yes,Yes,No,Not sure,No,No,Yes,Somewhat easy,No,No,6.9,9,Low,1
+30,Male,No,Sometimes,1-5,Yes,Yes,No,No,No,No,Yes,Somewhat difficult,Don't know,No,6.7,3,High,0
+21,Female,Yes,Sometimes,26-100,No,Yes,No,Not sure,Yes,No,Don't know,Don't know,Yes,No,5.1,2,Low,1
+43,Female,Yes,Rarely,26-100,Yes,Yes,Yes,Not sure,No,Don't know,Yes,Don't know,Don't know,No,7.3,4,Moderate,0
+42,Male,No,Often,100-500,Yes,Yes,Yes,Not sure,Don't know,No,No,Very easy,Yes,Yes,4.8,2,Low,1
+47,Female,Yes,Rarely,6-25,Yes,Yes,Don't know,No,Yes,Don't know,Yes,Don't know,No,No,6.7,7,Low,0
+28,Female,Yes,Sometimes,26-100,No,Yes,Don't know,Yes,Yes,Don't know,Yes,Somewhat easy,Don't know,No,6.9,10,Moderate,1
+24,Female,Yes,Sometimes,6-25,No,Yes,Don't know,Yes,No,Don't know,Don't know,Very difficult,Yes,Yes,6.9,6,Moderate,1
+48,Female,Yes,Sometimes,1-5,Yes,No,Yes,No,No,Don't know,Don't know,Very easy,Yes,No,5.1,8,Low,1
+61,Female,Yes,Rarely,500-1000,Yes,Yes,Don't know,No,No,No,Yes,Very easy,Don't know,Yes,5.9,5,Low,1
+27,Male,No,Rarely,100-500,Yes,Yes,Yes,Yes,No,Don't know,Yes,Somewhat easy,No,No,7.7,2,Low,0
+56,Female,Yes,Sometimes,6-25,No,Yes,Yes,No,No,No,Yes,Very difficult,No,Yes,6.9,4,Moderate,1
+30,Female,No,Rarely,26-100,No,No,Yes,Yes,No,No,No,Somewhat easy,Yes,Yes,5.9,1,High,0
+48,Male,No,Never,6-25,No,Yes,No,No,Yes,Don't know,Yes,Very easy,No,No,5.4,2,Moderate,0
+24,Male,No,Rarely,500-1000,Yes,Yes,Yes,Yes,Yes,No,No,Don't know,Yes,No,7.8,4,Low,0
+59,Male,Yes,Sometimes,1-5,No,Yes,Yes,No,No,Don't know,Don't know,Don't know,Don't know,No,6.8,6,High,1
+59,Female,No,Never,1-5,No,No,Yes,Not sure,No,Don't know,Don't know,Very easy,Don't know,No,5.3,4,Low,0
+53,Non-Binary/Other,No,Often,26-100,Yes,Yes,No,Yes,Don't know,No,Yes,Somewhat difficult,Don't know,No,6.6,4,Low,1
+37,Male,No,Sometimes,26-100,Yes,Yes,No,No,No,Don't know,Don't know,Somewhat easy,Yes,No,5.8,10,Moderate,1
+21,Female,No,Often,26-100,Yes,Yes,No,No,Yes,Yes,Don't know,Somewhat easy,Don't know,No,7.2,10,Low,1
+24,Male,No,Often,1-5,No,Yes,Yes,Yes,No,No,Yes,Somewhat easy,No,No,8.4,2,Low,1
+18,Non-Binary/Other,Yes,Sometimes,6-25,No,No,No,Yes,No,No,Yes,Somewhat easy,Don't know,No,5.4,9,Low,1
+61,Female,No,Rarely,26-100,No,Yes,No,Yes,Yes,No,Don't know,Somewhat easy,Yes,No,7.0,10,Moderate,0
+62,Female,No,Never,6-25,No,Yes,No,No,Don't know,No,Yes,Somewhat difficult,Don't know,No,7.0,8,Moderate,0
+59,Male,No,Rarely,500-1000,Yes,Yes,Yes,No,No,No,Don't know,Somewhat easy,No,No,4.0,8,Low,1
+64,Male,No,Sometimes,1-5,No,Yes,No,Yes,Yes,Yes,Don't know,Somewhat difficult,Yes,No,7.9,5,Moderate,0
+30,Male,Yes,Rarely,26-100,No,Yes,Don't know,No,No,Don't know,No,Somewhat difficult,No,No,9.5,3,Moderate,0
+39,Male,No,Rarely,26-100,Yes,Yes,Yes,Yes,Yes,No,Don't know,Somewhat easy,Yes,No,7.0,6,Moderate,0
+38,Female,Yes,Rarely,6-25,No,Yes,Yes,Not sure,No,No,Don't know,Very easy,No,No,8.6,9,Moderate,1
+39,Female,Yes,Often,26-100,Yes,Yes,Yes,Yes,No,No,Yes,Somewhat difficult,No,No,5.2,8,Low,1
+45,Non-Binary/Other,Yes,Rarely,100-500,Yes,Yes,No,Not sure,No,Don't know,Yes,Very difficult,No,No,5.9,7,Low,1
+26,Non-Binary/Other,Yes,Never,6-25,No,No,Yes,No,Don't know,Don't know,Don't know,Somewhat difficult,No,No,6.9,8,Moderate,0
+43,Male,No,Never,500-1000,No,No,Yes,No,Yes,No,Don't know,Somewhat difficult,No,No,5.7,4,Moderate,0
+26,Female,Yes,Often,26-100,No,No,Yes,No,No,Yes,Don't know,Somewhat easy,Yes,No,6.8,6,High,1
+32,Female,Yes,Sometimes,6-25,Yes,Yes,Don't know,No,Don't know,Don't know,Don't know,Somewhat difficult,Don't know,No,8.1,5,Low,1
+27,Female,No,Rarely,26-100,No,No,No,Yes,No,No,Yes,Somewhat easy,Don't know,No,5.7,2,Low,0
+41,Male,No,Never,6-25,No,Yes,No,No,Yes,Yes,Yes,Don't know,No,Yes,8.2,8,Low,0
+59,Male,No,Rarely,100-500,No,Yes,Don't know,No,Yes,No,No,Somewhat difficult,Yes,No,4.3,3,Low,0
+25,Male,No,Never,100-500,No,No,Yes,No,No,No,Yes,Somewhat easy,No,No,6.1,5,Moderate,0
+41,Female,No,Often,100-500,No,Yes,Don't know,No,Don't know,Don't know,Don't know,Somewhat easy,Don't know,No,6.5,8,High,1
+33,Female,Yes,Sometimes,1000+,Yes,Yes,No,Not sure,Don't know,Yes,Don't know,Very difficult,Don't know,Yes,5.6,9,Moderate,1
+43,Male,No,Sometimes,100-500,No,Yes,Yes,No,Don't know,No,Don't know,Somewhat easy,No,No,6.1,9,Moderate,0
+44,Female,No,Often,26-100,Yes,Yes,Don't know,Yes,No,Yes,Don't know,Somewhat easy,Yes,No,8.6,5,Moderate,1
+54,Female,Yes,Rarely,6-25,Yes,Yes,Don't know,No,No,Don't know,Yes,Somewhat difficult,Don't know,No,8.4,2,Low,0
+21,Male,No,Sometimes,26-100,Yes,Yes,Don't know,No,Don't know,Don't know,Yes,Somewhat difficult,No,No,7.7,7,Moderate,0
+41,Male,Yes,Often,1-5,No,No,Yes,Not sure,Don't know,No,No,Very easy,Yes,No,8.2,7,Moderate,1
+36,Female,Yes,Rarely,100-500,Yes,Yes,Don't know,Not sure,No,No,Don't know,Somewhat easy,Yes,No,6.0,8,Low,1
+53,Male,No,Sometimes,26-100,No,Yes,Don't know,No,No,No,No,Don't know,No,No,5.2,8,Moderate,1
+56,Female,No,Rarely,1-5,Yes,Yes,Yes,Yes,No,Don't know,Don't know,Don't know,No,No,5.8,5,Moderate,0
+27,Male,No,Rarely,1-5,No,Yes,Yes,No,Yes,Yes,Don't know,Somewhat difficult,Don't know,No,5.9,1,Low,0
+42,Female,No,Never,6-25,No,No,Yes,No,Yes,Don't know,Yes,Don't know,Don't know,No,6.0,4,Low,0
+35,Male,Yes,Rarely,26-100,No,Yes,Don't know,Not sure,Don't know,Yes,Yes,Somewhat difficult,Yes,No,7.5,4,Low,0
+36,Male,Yes,Sometimes,26-100,Yes,Yes,No,Yes,Don't know,No,Don't know,Somewhat easy,Don't know,No,7.2,3,Low,1
+53,Female,No,Often,26-100,No,Yes,Yes,Yes,Yes,No,Yes,Somewhat easy,No,No,6.6,8,Low,1
+27,Male,No,Sometimes,26-100,No,Yes,Yes,Yes,No,Don't know,Don't know,Very easy,No,No,6.7,3,Moderate,0
+50,Male,Yes,Often,26-100,No,Yes,Yes,No,Don't know,Don't know,Don't know,Somewhat easy,Don't know,Yes,8.2,5,Moderate,1
+22,Male,No,Sometimes,6-25,No,Yes,No,Not sure,No,No,Yes,Somewhat easy,Don't know,No,5.1,2,Moderate,0
+64,Female,Yes,Never,1-5,No,Yes,Yes,Yes,No,No,No,Very difficult,No,No,7.8,6,High,0
+52,Female,No,Sometimes,26-100,Yes,Yes,Don't know,No,No,Don't know,No,Somewhat difficult,Don't know,No,4.1,6,Moderate,0
+61,Female,Yes,Never,26-100,No,Yes,No,No,Don't know,No,Don't know,Somewhat difficult,Don't know,No,6.1,8,Moderate,0
+51,Male,No,Sometimes,1-5,No,Yes,No,No,Don't know,Don't know,Yes,Somewhat easy,Don't know,No,8.8,8,Moderate,0
+50,Male,No,Often,6-25,Yes,Yes,Yes,Yes,No,No,Don't know,Very easy,Don't know,No,7.2,1,Moderate,0
+38,Male,Yes,Never,1-5,No,Yes,Yes,Not sure,Yes,No,Don't know,Somewhat easy,No,No,6.2,5,Low,0
+34,Male,No,Sometimes,26-100,Yes,No,No,Yes,Don't know,Yes,Don't know,Somewhat difficult,No,No,8.0,2,Low,0
+39,Female,No,Sometimes,6-25,No,Yes,Yes,No,Yes,No,Yes,Somewhat easy,Don't know,No,7.6,10,Moderate,0
+54,Male,Yes,Sometimes,26-100,No,Yes,Yes,Yes,No,No,Don't know,Somewhat easy,No,No,7.5,5,Moderate,1
+32,Male,Yes,Rarely,100-500,Yes,Yes,Don't know,No,Yes,Yes,Don't know,Somewhat easy,Yes,No,6.5,10,High,1
+52,Female,Yes,Rarely,6-25,No,Yes,Yes,Not sure,No,Yes,Don't know,Somewhat difficult,Don't know,Yes,8.0,9,Moderate,1
+45,Male,Yes,Never,1000+,Yes,Yes,Yes,Yes,No,No,Don't know,Don't know,Yes,Yes,6.0,4,High,0
+24,Male,No,Rarely,26-100,Yes,Yes,Yes,Yes,Yes,No,Don't know,Somewhat difficult,Don't know,No,5.9,8,Low,1
+49,Female,No,Never,26-100,Yes,Yes,Yes,No,Don't know,Don't know,Don't know,Somewhat easy,Don't know,No,9.2,1,Moderate,0
+28,Male,No,Sometimes,26-100,No,Yes,Don't know,No,Yes,Yes,Yes,Somewhat easy,No,Yes,6.2,8,High,1
+27,Female,Yes,Never,26-100,Yes,Yes,Yes,No,Don't know,No,Don't know,Very easy,Yes,No,4.2,6,Low,1
+26,Female,Yes,Often,26-100,No,Yes,Yes,Yes,Don't know,No,Yes,Very easy,Yes,No,8.2,8,Low,1
+31,Female,Yes,Sometimes,26-100,No,Yes,No,Yes,No,No,Don't know,Very easy,No,No,8.6,6,Low,1
+30,Male,No,Sometimes,1-5,Yes,Yes,Yes,No,No,Don't know,Don't know,Very easy,Don't know,No,6.5,3,Moderate,0
+42,Female,No,Rarely,1-5,No,Yes,Yes,Yes,No,No,Yes,Very easy,No,No,4.1,8,Low,1
+19,Male,Yes,Sometimes,6-25,No,Yes,Yes,Not sure,No,Don't know,Don't know,Very easy,Yes,No,6.7,5,Moderate,1
+52,Male,No,Often,6-25,No,No,Yes,Yes,No,No,Don't know,Very easy,No,No,9.5,10,Low,1
+24,Male,No,Never,6-25,Yes,No,Yes,No,No,No,Yes,Somewhat difficult,Don't know,No,7.1,5,Low,0
+38,Non-Binary/Other,No,Rarely,1-5,Yes,Yes,Yes,Yes,No,No,No,Don't know,No,No,7.8,7,High,0
+35,Male,No,Sometimes,100-500,Yes,Yes,Don't know,Yes,No,Don't know,No,Very difficult,Don't know,No,7.9,6,Low,0
+20,Male,No,Never,500-1000,Yes,Yes,Yes,No,Don't know,Don't know,Don't know,Very easy,No,No,8.1,9,Low,0
+59,Female,No,Never,1000+,Yes,No,No,No,Yes,No,Don't know,Somewhat easy,Don't know,No,9.2,7,Low,0
+56,Male,No,Rarely,26-100,Yes,Yes,No,Yes,No,Don't know,Don't know,Very difficult,No,No,8.2,3,Moderate,0
+58,Male,No,Never,100-500,Yes,Yes,No,Yes,No,Yes,Don't know,Very easy,Yes,No,6.7,5,Low,0
+28,Male,Yes,Sometimes,500-1000,Yes,Yes,Yes,Yes,No,Don't know,Don't know,Very difficult,Don't know,No,5.3,9,Moderate,1
+56,Male,Yes,Rarely,26-100,Yes,Yes,Yes,No,Yes,Yes,No,Somewhat difficult,No,No,7.4,10,High,1
+41,Male,Yes,Often,6-25,Yes,Yes,No,No,No,No,No,Don't know,No,Yes,6.5,2,Low,1
+63,Male,No,Sometimes,1000+,No,Yes,No,Yes,Yes,Yes,Don't know,Very difficult,Don't know,Yes,7.7,1,Low,0
+36,Female,Yes,Sometimes,26-100,Yes,Yes,No,No,No,Don't know,Don't know,Somewhat difficult,Don't know,Yes,5.7,8,Moderate,1
+21,Male,No,Sometimes,26-100,No,Yes,Yes,No,Don't know,Don't know,Don't know,Somewhat difficult,Yes,No,6.4,8,Moderate,0
+43,Male,No,Often,6-25,Yes,No,Don't know,Not sure,No,Don't know,Don't know,Very easy,No,No,6.8,2,Low,0
+55,Female,No,Rarely,1-5,No,Yes,Yes,Not sure,No,Don't know,Don't know,Very easy,Don't know,No,5.6,8,Moderate,0
+59,Male,Yes,Often,100-500,Yes,Yes,Yes,Yes,No,No,No,Somewhat easy,Don't know,No,6.9,5,High,1
+49,Female,No,Sometimes,26-100,No,Yes,Yes,Yes,Don't know,Don't know,Don't know,Very easy,Yes,No,7.8,2,Low,0
+56,Male,No,Sometimes,6-25,No,Yes,Yes,Yes,No,Don't know,No,Very easy,No,No,9.3,7,Moderate,0
+62,Male,No,Sometimes,6-25,Yes,Yes,No,No,Don't know,No,Yes,Somewhat easy,No,No,5.8,7,Low,1
+63,Male,Yes,Rarely,26-100,No,Yes,No,Not sure,No,Yes,Don't know,Very difficult,Don't know,No,8.0,3,Moderate,0
+53,Male,No,Rarely,26-100,No,Yes,Don't know,No,No,No,Don't know,Very easy,Yes,No,4.2,1,Low,0
+57,Male,Yes,Sometimes,6-25,Yes,Yes,Don't know,Yes,Yes,Don't know,No,Somewhat easy,Don't know,Yes,6.8,4,Moderate,1
+54,Male,Yes,Never,500-1000,No,Yes,No,No,No,Don't know,Don't know,Somewhat easy,Yes,Yes,6.9,2,Moderate,0
+50,Male,No,Sometimes,1-5,No,Yes,No,Yes,Yes,Don't know,Don't know,Somewhat easy,Don't know,No,7.9,4,Low,0
+53,Male,No,Rarely,6-25,No,Yes,Yes,Yes,Don't know,Don't know,Don't know,Very easy,Don't know,No,6.1,8,Moderate,0
+20,Male,No,Never,26-100,Yes,Yes,No,No,No,Don't know,Don't know,Don't know,Yes,No,7.1,2,Moderate,0
+26,Male,No,Never,6-25,No,Yes,Yes,Yes,Don't know,Don't know,No,Somewhat difficult,No,No,8.2,1,Low,0
+25,Male,No,Never,100-500,No,Yes,Yes,Yes,Yes,No,Don't know,Somewhat easy,No,No,5.3,3,High,0
+50,Male,No,Sometimes,100-500,No,Yes,Yes,No,Yes,No,Don't know,Very easy,Don't know,No,4.3,10,Low,1
+23,Female,Yes,Rarely,100-500,No,Yes,Yes,Yes,Don't know,No,Don't know,Somewhat easy,No,Yes,8.2,7,Moderate,1
+58,Male,No,Often,1-5,Yes,Yes,No,Yes,No,No,Don't know,Very difficult,Don't know,No,5.5,6,Low,1
+56,Female,Yes,Sometimes,1-5,No,Yes,Don't know,Yes,No,Don't know,Yes,Very easy,Don't know,No,7.4,6,Moderate,1
+21,Female,No,Never,6-25,Yes,Yes,Yes,Not sure,Don't know,No,Yes,Somewhat easy,Don't know,No,9.3,7,Low,0
+30,Male,No,Sometimes,26-100,Yes,No,Don't know,No,No,Yes,Don't know,Very easy,Don't know,No,7.9,8,Low,1
+19,Female,Yes,Often,100-500,No,Yes,No,Yes,Yes,Yes,Don't know,Don't know,No,No,5.5,3,Low,1
+22,Female,No,Sometimes,100-500,No,Yes,No,No,Don't know,No,Don't know,Very easy,Don't know,No,4.9,3,Moderate,0
+61,Male,No,Never,100-500,Yes,Yes,No,Yes,Yes,No,No,Don't know,Yes,No,5.8,10,Moderate,1
+44,Male,No,Often,500-1000,No,Yes,Yes,No,Don't know,No,Yes,Somewhat easy,Yes,No,7.0,8,Moderate,1
+49,Female,No,Sometimes,100-500,Yes,Yes,Don't know,No,Yes,Yes,Yes,Somewhat difficult,No,No,6.5,7,High,0
+38,Female,No,Never,6-25,Yes,Yes,No,Not sure,No,No,Don't know,Somewhat difficult,No,No,8.6,10,High,0
+25,Male,No,Never,6-25,No,Yes,Don't know,No,Yes,Yes,Yes,Very easy,Don't know,No,7.7,5,Moderate,0
+55,Male,Yes,Sometimes,26-100,Yes,Yes,No,Not sure,No,No,Don't know,Somewhat easy,Yes,No,5.9,4,Moderate,1
+25,Male,No,Never,6-25,Yes,Yes,Don't know,Not sure,Yes,No,No,Somewhat easy,Don't know,Yes,7.9,6,Low,0
+20,Male,No,Sometimes,1-5,Yes,Yes,No,Not sure,Don't know,No,Don't know,Very easy,Don't know,No,8.8,9,Moderate,0
+61,Female,Yes,Rarely,26-100,No,Yes,Yes,No,No,No,Yes,Very difficult,No,No,6.4,6,Moderate,0
+20,Male,Yes,Often,100-500,Yes,Yes,Yes,Yes,Yes,No,Yes,Very easy,Don't know,No,7.4,8,Low,1
+39,Male,No,Sometimes,1-5,Yes,No,Yes,Yes,No,Don't know,Don't know,Somewhat difficult,Yes,No,5.7,1,Moderate,0
+23,Female,No,Rarely,100-500,No,Yes,Yes,Yes,No,No,Don't know,Somewhat easy,Yes,No,6.6,6,High,0
+19,Male,No,Never,100-500,No,Yes,Yes,Yes,Yes,No,Yes,Very easy,Don't know,No,5.6,2,Low,0
+40,Male,No,Sometimes,26-100,Yes,Yes,Don't know,No,Yes,Yes,Don't know,Somewhat difficult,No,No,8.4,3,Low,0
+61,Female,Yes,Sometimes,1-5,No,Yes,No,No,No,No,Yes,Somewhat difficult,Yes,No,6.1,6,Low,1
+19,Female,Yes,Sometimes,6-25,Yes,No,Don't know,Not sure,Yes,Yes,No,Somewhat easy,Don't know,No,7.4,2,Low,0
+55,Male,No,Rarely,100-500,No,No,Don't know,Yes,Yes,Yes,Yes,Somewhat easy,Don't know,Yes,7.6,4,Low,0
+34,Male,Yes,Rarely,100-500,Yes,Yes,No,Yes,No,No,No,Somewhat easy,No,No,10.8,6,Low,1
+52,Male,Yes,Never,500-1000,Yes,No,Don't know,Not sure,No,No,No,Very difficult,No,No,6.5,5,Low,0
+51,Male,Yes,Sometimes,26-100,Yes,Yes,No,Yes,No,No,Yes,Somewhat easy,No,No,5.8,6,High,1
+40,Male,No,Never,1-5,Yes,Yes,Don't know,Yes,Yes,Don't know,Don't know,Somewhat easy,Don't know,No,6.7,6,Low,0
+47,Male,No,Rarely,1-5,No,No,Yes,Not sure,Don't know,Yes,No,Somewhat difficult,Yes,No,5.7,8,Low,1
+25,Male,Yes,Sometimes,100-500,Yes,No,Yes,Not sure,Don't know,Don't know,Don't know,Very easy,Yes,No,6.2,9,Low,1
+39,Male,No,Often,6-25,Yes,Yes,Yes,No,No,Yes,Yes,Somewhat easy,No,No,7.7,5,Low,1
+61,Male,No,Rarely,6-25,No,No,No,Not sure,Yes,No,No,Somewhat easy,No,No,5.9,6,High,0
+53,Male,No,Rarely,26-100,No,No,No,No,Don't know,Yes,Yes,Don't know,No,No,7.5,6,Moderate,0
+22,Male,Yes,Sometimes,1-5,Yes,No,No,Not sure,No,Don't know,Don't know,Don't know,No,No,7.6,6,Moderate,1
+30,Male,No,Sometimes,6-25,Yes,No,Yes,Not sure,No,No,Don't know,Somewhat difficult,Yes,No,7.1,2,Moderate,0
+46,Male,No,Rarely,26-100,Yes,No,Don't know,Yes,No,Yes,Don't know,Somewhat easy,Yes,Yes,7.7,4,Moderate,0
+48,Female,No,Often,6-25,Yes,Yes,No,No,No,No,No,Somewhat difficult,Yes,No,6.4,1,Low,0
+64,Female,No,Sometimes,1-5,Yes,No,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,No,No,4.2,1,Low,1
+33,Female,Yes,Rarely,100-500,No,Yes,No,Yes,No,Don't know,Don't know,Somewhat easy,No,No,6.9,1,Low,0
+59,Female,No,Rarely,100-500,No,No,No,Not sure,No,No,Yes,Don't know,No,No,6.9,7,High,0
+47,Male,No,Sometimes,6-25,Yes,Yes,Don't know,No,No,Yes,Yes,Very easy,No,No,6.3,1,Low,0
+33,Male,Yes,Sometimes,100-500,Yes,Yes,No,No,Don't know,No,No,Somewhat easy,Yes,No,7.6,6,Moderate,1
+29,Male,No,Never,6-25,Yes,Yes,Yes,Not sure,Yes,Yes,Don't know,Don't know,No,No,7.8,2,Low,0
+34,Female,Yes,Sometimes,26-100,Yes,Yes,Yes,Not sure,No,No,Yes,Somewhat difficult,Yes,No,7.1,6,Low,1
+33,Female,No,Sometimes,500-1000,Yes,Yes,Yes,Not sure,No,No,Don't know,Very easy,Yes,No,6.9,6,Moderate,0
+29,Male,No,Rarely,100-500,No,No,Don't know,No,No,No,Don't know,Very easy,No,Yes,8.4,3,Low,0
+25,Male,No,Sometimes,100-500,No,No,Yes,Yes,No,Don't know,Don't know,Somewhat easy,Don't know,No,5.4,8,High,1
+37,Male,Yes,Often,1-5,No,Yes,Don't know,Yes,No,No,Yes,Somewhat easy,No,No,6.4,4,Low,1
+20,Male,No,Never,1-5,No,No,No,No,Yes,Don't know,Don't know,Somewhat easy,Don't know,Yes,8.1,7,Low,0
+33,Female,No,Rarely,500-1000,No,No,Don't know,Yes,No,No,Yes,Somewhat easy,No,No,7.5,4,Moderate,0
+47,Male,No,Rarely,6-25,No,Yes,Yes,No,No,No,Yes,Don't know,No,No,6.5,1,Moderate,0
+62,Male,No,Often,6-25,Yes,Yes,Don't know,No,No,No,Don't know,Somewhat easy,Don't know,Yes,7.3,6,Low,1
+40,Non-Binary/Other,No,Often,100-500,No,No,Don't know,Not sure,Yes,Don't know,Yes,Somewhat easy,Yes,No,6.1,5,Moderate,0
+45,Female,Yes,Rarely,100-500,No,Yes,Don't know,No,No,No,Yes,Somewhat easy,Yes,Yes,7.0,9,Moderate,1
+57,Male,No,Sometimes,500-1000,Yes,No,Yes,No,Yes,Yes,Yes,Very easy,Don't know,No,7.7,9,Low,1
+22,Male,No,Sometimes,6-25,No,No,Yes,Yes,Yes,Yes,No,Very easy,No,No,8.5,8,High,1
+37,Male,Yes,Sometimes,500-1000,Yes,No,No,Yes,No,Don't know,Yes,Don't know,Yes,No,7.7,7,Low,1
+57,Male,No,Rarely,1-5,No,Yes,Yes,Yes,Yes,No,Yes,Very difficult,Yes,No,8.6,2,Low,0
+61,Male,No,Rarely,1-5,No,Yes,Yes,No,No,No,Don't know,Very easy,Don't know,Yes,4.9,8,Moderate,1
+18,Male,Yes,Rarely,26-100,No,Yes,Yes,Yes,No,Yes,No,Very difficult,Don't know,Yes,3.9,3,Low,1
+47,Male,No,Sometimes,1-5,No,Yes,No,No,Don't know,Don't know,Don't know,Very easy,No,Yes,4.0,6,Moderate,1
+38,Male,No,Never,6-25,No,Yes,No,No,Don't know,Don't know,No,Somewhat difficult,Yes,No,8.3,10,Moderate,0
+37,Female,No,Often,26-100,No,Yes,Yes,Yes,No,Yes,No,Very easy,Don't know,No,7.6,7,Low,1
+23,Male,Yes,Never,6-25,No,Yes,Yes,Yes,No,Yes,Don't know,Don't know,No,No,5.9,6,High,1
+39,Male,Yes,Rarely,6-25,No,No,No,No,Yes,Don't know,Yes,Very easy,No,No,6.3,5,Moderate,0
+35,Male,No,Sometimes,6-25,No,Yes,No,No,No,Don't know,Don't know,Somewhat easy,Don't know,No,7.2,4,Moderate,0
+25,Non-Binary/Other,No,Sometimes,26-100,No,Yes,Yes,No,No,No,Don't know,Very difficult,No,No,5.9,2,Low,0
+56,Male,No,Never,26-100,No,Yes,Yes,No,Yes,Don't know,Yes,Very easy,No,No,5.7,9,Low,0
+49,Male,No,Rarely,100-500,No,Yes,Don't know,No,Yes,No,Don't know,Somewhat easy,Don't know,No,5.9,7,Moderate,0
+50,Non-Binary/Other,Yes,Often,100-500,No,Yes,Don't know,Not sure,Yes,Yes,Yes,Very easy,Don't know,Yes,5.8,7,Moderate,1
+33,Female,No,Rarely,26-100,No,Yes,Don't know,No,No,No,Don't know,Somewhat difficult,No,No,6.9,4,Low,0
+29,Female,Yes,Rarely,100-500,Yes,Yes,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,No,9.0,5,Moderate,0
+55,Male,No,Sometimes,1-5,Yes,Yes,Yes,Yes,No,Don't know,Don't know,Somewhat easy,No,No,5.5,6,Moderate,1
+51,Male,No,Never,6-25,No,Yes,No,No,No,Yes,Yes,Don't know,No,No,6.7,2,Low,0
+31,Female,No,Sometimes,100-500,Yes,No,Yes,Yes,No,No,Yes,Somewhat easy,No,No,7.4,4,Moderate,0
+53,Female,No,Rarely,6-25,Yes,No,No,Yes,No,Don't know,Yes,Very easy,No,Yes,7.5,4,Low,0
+50,Male,Yes,Rarely,1000+,No,No,Yes,Yes,Yes,No,Yes,Somewhat difficult,Yes,No,6.1,4,Low,0
+40,Male,No,Rarely,26-100,Yes,No,No,No,No,No,No,Very difficult,Yes,No,7.6,7,Low,0
+62,Male,Yes,Never,100-500,Yes,No,No,Yes,No,Don't know,Don't know,Don't know,No,Yes,7.3,7,Low,1
+19,Female,No,Rarely,26-100,No,No,Yes,Yes,No,No,No,Very easy,No,No,6.2,7,Low,0
+58,Male,Yes,Never,26-100,No,Yes,No,Not sure,No,No,Don't know,Somewhat easy,No,No,5.0,7,High,1
+38,Male,No,Sometimes,6-25,No,Yes,Yes,Not sure,No,Don't know,Don't know,Very difficult,No,No,5.3,2,Moderate,0
+19,Male,No,Rarely,100-500,No,Yes,Yes,No,Yes,Yes,Don't know,Very difficult,Don't know,No,7.8,5,Low,0
+44,Male,Yes,Rarely,26-100,No,Yes,Yes,Not sure,No,Don't know,Yes,Somewhat difficult,Don't know,No,8.7,10,Moderate,1
+26,Male,No,Often,1000+,Yes,Yes,Yes,Not sure,Don't know,No,No,Somewhat easy,No,No,6.8,2,Moderate,0
+18,Male,No,Sometimes,6-25,No,Yes,Yes,No,No,No,Don't know,Somewhat easy,Yes,No,8.6,5,Low,0
+28,Female,No,Never,1-5,No,No,Don't know,Yes,Yes,No,Don't know,Very easy,No,No,6.7,6,Low,0
+20,Male,Yes,Often,6-25,Yes,No,Yes,Not sure,Yes,Don't know,Don't know,Don't know,No,No,5.3,3,Low,1
+40,Female,Yes,Rarely,26-100,Yes,Yes,Yes,No,Don't know,Yes,Don't know,Very easy,Yes,Yes,6.5,6,Low,1
+43,Male,Yes,Never,500-1000,No,Yes,Yes,No,Yes,No,Yes,Somewhat difficult,Don't know,Yes,8.7,5,Moderate,0
+21,Male,No,Sometimes,6-25,Yes,No,No,No,Yes,No,Don't know,Somewhat difficult,No,Yes,6.0,4,Moderate,0
+35,Male,No,Sometimes,26-100,No,Yes,No,No,No,No,Yes,Somewhat easy,No,No,6.6,10,High,0
+23,Male,Yes,Rarely,6-25,Yes,No,No,Not sure,Don't know,No,Don't know,Somewhat easy,No,No,8.3,9,Moderate,1
+52,Male,No,Rarely,26-100,No,Yes,No,Yes,No,Don't know,Don't know,Somewhat difficult,Yes,No,8.3,8,Low,0
+39,Male,Yes,Sometimes,500-1000,No,Yes,Don't know,Not sure,No,Don't know,Don't know,Somewhat easy,Yes,No,7.2,7,Moderate,1
+60,Male,Yes,Rarely,6-25,Yes,Yes,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,Yes,7.5,1,Low,1
+32,Non-Binary/Other,No,Often,26-100,Yes,No,No,No,Yes,No,Don't know,Somewhat easy,Yes,Yes,8.2,9,Low,1
+39,Male,Yes,Rarely,1000+,No,Yes,Yes,No,Don't know,No,Yes,Very difficult,Yes,Yes,7.2,9,Moderate,1
+54,Female,Yes,Often,500-1000,No,Yes,No,Yes,No,Yes,Yes,Don't know,Don't know,No,8.5,6,Low,1
+59,Male,No,Sometimes,26-100,No,Yes,No,Yes,No,Don't know,Don't know,Somewhat difficult,No,Yes,7.7,7,Low,1
+29,Female,Yes,Sometimes,26-100,No,Yes,No,Yes,Don't know,Don't know,Yes,Very difficult,Yes,No,6.6,3,Moderate,0
+64,Female,No,Sometimes,6-25,No,No,Don't know,No,Don't know,Don't know,Yes,Somewhat easy,No,No,7.4,5,High,0
+59,Female,No,Sometimes,26-100,Yes,No,No,No,No,No,Yes,Somewhat difficult,No,No,6.3,7,Low,0
+55,Male,No,Rarely,100-500,Yes,Yes,Don't know,Yes,Yes,No,Don't know,Don't know,No,No,5.5,1,Low,0
+35,Male,No,Rarely,26-100,Yes,Yes,Yes,Yes,No,Yes,Yes,Somewhat easy,Yes,No,5.3,1,Moderate,0
+62,Male,No,Rarely,6-25,No,Yes,Yes,Not sure,No,No,Don't know,Very easy,No,Yes,6.5,5,Moderate,0
+52,Female,No,Often,6-25,Yes,Yes,Yes,Yes,Don't know,No,Don't know,Don't know,Yes,No,7.2,9,Low,1
+47,Female,No,Sometimes,6-25,Yes,No,Don't know,Not sure,Don't know,Don't know,Don't know,Very difficult,No,Yes,9.1,7,High,0
+41,Non-Binary/Other,No,Rarely,6-25,No,Yes,Don't know,Yes,Yes,Don't know,Yes,Somewhat easy,No,Yes,7.3,1,Moderate,0
+59,Male,No,Never,1-5,No,Yes,No,No,Don't know,Don't know,Don't know,Don't know,Yes,No,7.0,5,Moderate,0
+47,Female,No,Rarely,26-100,Yes,Yes,No,Yes,No,Don't know,Don't know,Somewhat easy,No,No,6.7,8,High,0
+31,Female,Yes,Sometimes,1-5,Yes,No,No,No,No,Yes,Don't know,Somewhat easy,No,No,6.3,8,High,1
+23,Male,Yes,Sometimes,6-25,No,No,Don't know,No,Yes,No,Don't know,Somewhat difficult,No,No,7.0,2,Low,1
+20,Male,Yes,Sometimes,26-100,No,No,Don't know,Yes,Don't know,Yes,Don't know,Somewhat easy,No,No,6.4,7,Low,1
+33,Female,No,Often,6-25,No,Yes,No,No,No,No,Yes,Somewhat difficult,No,No,6.4,10,Moderate,1
+24,Male,No,Rarely,1-5,Yes,Yes,No,No,No,No,Don't know,Very easy,Don't know,No,7.9,5,High,0
+31,Female,No,Sometimes,6-25,No,No,Yes,No,Don't know,No,Yes,Very easy,Yes,No,5.6,9,Moderate,1
+26,Male,No,Rarely,6-25,No,Yes,No,No,No,No,Yes,Somewhat easy,Don't know,No,6.5,3,Low,0
+32,Female,No,Rarely,26-100,Yes,Yes,Yes,Yes,No,Yes,Don't know,Somewhat easy,Yes,No,5.9,1,Moderate,0
+38,Male,Yes,Rarely,1-5,No,Yes,Yes,No,Don't know,Yes,No,Very easy,No,No,7.0,4,Low,0
+52,Male,No,Never,100-500,Yes,No,Don't know,Not sure,No,Yes,Yes,Don't know,No,Yes,7.9,7,High,0
+19,Male,No,Often,500-1000,Yes,Yes,No,Not sure,Don't know,Yes,Don't know,Somewhat difficult,Yes,No,7.3,1,Low,0
+44,Female,No,Rarely,100-500,No,Yes,Don't know,Not sure,Don't know,Yes,Don't know,Very easy,Yes,No,6.5,2,High,0
+19,Female,Yes,Sometimes,26-100,Yes,Yes,Yes,Yes,No,No,Yes,Somewhat easy,Yes,No,8.0,5,Low,1
+52,Male,No,Often,500-1000,Yes,Yes,No,Not sure,No,Don't know,Don't know,Very difficult,Don't know,No,7.9,9,High,1
+35,Male,No,Sometimes,26-100,Yes,Yes,Yes,No,No,No,No,Somewhat easy,No,Yes,6.9,1,Low,0
+31,Female,No,Never,1-5,No,No,Yes,Yes,No,No,No,Very easy,No,No,8.9,4,Moderate,0
+37,Male,No,Sometimes,6-25,No,No,Yes,Not sure,No,Yes,Yes,Very easy,Don't know,Yes,7.3,3,High,0
+35,Female,No,Rarely,500-1000,No,Yes,Yes,No,No,Don't know,Yes,Somewhat easy,Don't know,No,7.3,5,Moderate,0
+27,Male,Yes,Sometimes,6-25,Yes,No,Yes,Yes,Yes,No,Yes,Somewhat easy,Don't know,No,5.2,5,Moderate,1
+42,Male,No,Sometimes,1-5,No,No,Yes,Yes,Yes,Don't know,Yes,Somewhat difficult,No,Yes,4.6,10,Low,1
+19,Male,No,Sometimes,100-500,No,Yes,Yes,Not sure,Yes,Don't know,Don't know,Don't know,Yes,No,6.9,2,Moderate,0
+42,Male,No,Rarely,100-500,No,Yes,No,Yes,Yes,Don't know,Don't know,Somewhat easy,No,No,8.1,5,High,0
+50,Female,No,Sometimes,6-25,No,No,Yes,Yes,No,Yes,Don't know,Very difficult,Yes,Yes,7.2,9,Low,1
+53,Male,Yes,Never,26-100,No,Yes,No,No,Yes,No,Don't know,Don't know,Yes,No,8.0,5,Moderate,0
+48,Male,Yes,Never,6-25,Yes,Yes,No,Yes,Yes,Yes,Yes,Don't know,Yes,No,6.3,10,Moderate,1
+31,Female,No,Rarely,100-500,No,No,No,Not sure,Yes,Yes,Don't know,Don't know,Don't know,Yes,6.9,2,Low,0
+18,Male,No,Never,6-25,Yes,Yes,Don't know,No,No,Yes,Don't know,Very difficult,Don't know,Yes,6.8,7,Low,0
+63,Male,No,Rarely,6-25,No,Yes,No,No,No,Don't know,Yes,Somewhat difficult,Yes,No,4.5,6,Low,0
+33,Female,Yes,Sometimes,100-500,Yes,Yes,No,Not sure,Yes,Don't know,Yes,Somewhat easy,Yes,No,9.1,7,Low,1
+63,Female,No,Often,26-100,Yes,Yes,Yes,No,No,No,Don't know,Somewhat easy,Yes,No,8.4,8,High,1
+20,Male,No,Rarely,26-100,Yes,No,No,Yes,No,No,Don't know,Very difficult,No,No,8.0,10,Moderate,0
+52,Female,No,Rarely,26-100,No,Yes,Don't know,Not sure,Yes,Don't know,Don't know,Somewhat easy,Yes,No,8.5,5,Low,0
+58,Female,Yes,Rarely,6-25,No,Yes,Yes,No,No,No,Yes,Very easy,Don't know,No,6.2,2,Low,0
+23,Male,No,Rarely,26-100,No,Yes,Yes,Yes,Yes,No,Yes,Very easy,Yes,No,7.8,7,Moderate,0
+42,Male,No,Never,6-25,No,Yes,Yes,No,No,No,Don't know,Very difficult,Yes,Yes,6.2,7,Low,0
+30,Female,Yes,Often,6-25,No,Yes,No,Not sure,Yes,Don't know,Don't know,Somewhat difficult,Yes,No,7.0,8,Low,1
+51,Female,No,Rarely,6-25,Yes,Yes,Yes,Not sure,Don't know,No,Yes,Somewhat easy,Don't know,No,4.5,7,Low,0
+25,Male,No,Rarely,26-100,Yes,No,No,Not sure,Yes,Don't know,No,Somewhat easy,Don't know,Yes,6.6,10,High,0
+38,Female,No,Never,1000+,No,Yes,Yes,Not sure,No,No,Don't know,Somewhat difficult,Don't know,No,4.8,7,Low,0
+51,Female,No,Often,1000+,No,Yes,Don't know,No,Don't know,No,Don't know,Very easy,No,Yes,5.2,9,Low,1
+21,Male,Yes,Sometimes,26-100,No,Yes,Yes,Not sure,Yes,No,Yes,Somewhat easy,Yes,No,6.7,8,High,1
+42,Male,Yes,Often,6-25,No,Yes,Yes,Yes,No,Yes,No,Somewhat easy,Yes,No,5.9,2,Low,1
+32,Male,No,Sometimes,26-100,Yes,Yes,No,Yes,No,No,Don't know,Don't know,No,Yes,7.2,2,High,0
+21,Female,Yes,Rarely,100-500,No,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,Don't know,No,9.0,7,Low,0
+62,Male,No,Rarely,6-25,No,No,Yes,No,Yes,Don't know,Yes,Somewhat easy,Yes,No,6.0,10,Low,0
+29,Male,Yes,Sometimes,1000+,No,Yes,Yes,Yes,Yes,No,Yes,Somewhat difficult,No,No,6.5,10,Low,1
+49,Female,No,Rarely,6-25,Yes,Yes,No,Yes,No,Don't know,Don't know,Somewhat easy,No,No,7.7,3,Low,0
+49,Female,No,Sometimes,1000+,No,Yes,Don't know,Yes,No,Don't know,No,Somewhat easy,Yes,No,5.9,1,Low,1
+45,Male,No,Never,100-500,No,No,Don't know,No,No,Don't know,Don't know,Somewhat easy,No,No,5.9,9,Low,0
+30,Female,No,Never,100-500,Yes,Yes,No,Not sure,Yes,Don't know,Don't know,Don't know,No,No,6.2,3,Low,0
+48,Male,No,Sometimes,6-25,No,Yes,Yes,Not sure,No,No,Yes,Somewhat easy,Yes,No,7.9,1,Low,0
+31,Female,No,Sometimes,1-5,No,Yes,No,No,No,Yes,Don't know,Somewhat difficult,No,No,4.5,6,Moderate,0
+37,Male,Yes,Sometimes,6-25,No,Yes,No,Not sure,No,Don't know,Don't know,Don't know,Don't know,No,5.7,4,Moderate,1
+35,Male,No,Never,6-25,No,Yes,Yes,No,No,Don't know,Don't know,Very difficult,No,No,8.8,1,High,0
+46,Female,No,Sometimes,1-5,No,No,Yes,Yes,No,Don't know,Yes,Somewhat difficult,No,No,3.0,4,Moderate,0
+23,Male,No,Rarely,26-100,No,Yes,Yes,Yes,No,No,Don't know,Somewhat difficult,Yes,No,6.6,8,High,0
+49,Male,No,Never,26-100,Yes,Yes,No,No,Yes,No,No,Don't know,No,No,8.8,7,Low,0
+46,Female,No,Rarely,26-100,Yes,Yes,Yes,Yes,No,Yes,Don't know,Don't know,Don't know,No,9.3,1,Low,0
+60,Female,No,Never,26-100,Yes,Yes,Don't know,No,Yes,Don't know,Don't know,Don't know,No,No,7.8,10,Low,0
+19,Female,Yes,Rarely,1-5,No,Yes,Yes,No,No,Yes,No,Somewhat difficult,Yes,No,8.3,9,Moderate,1
+40,Female,No,Rarely,1000+,No,Yes,Yes,No,No,No,Don't know,Somewhat easy,Don't know,No,5.6,6,High,0
+36,Male,No,Rarely,6-25,No,Yes,Yes,Not sure,No,No,Don't know,Very easy,Don't know,Yes,5.7,2,Moderate,0
+48,Male,No,Never,26-100,No,Yes,Yes,No,No,No,No,Somewhat easy,No,No,9.0,3,Low,0
+22,Male,No,Never,26-100,No,Yes,Yes,Yes,Yes,Yes,No,Don't know,No,No,6.5,7,Moderate,0
+36,Male,Yes,Rarely,100-500,No,Yes,Yes,No,No,Don't know,Don't know,Don't know,Yes,No,4.4,3,Low,1
+51,Female,No,Never,1-5,Yes,No,Yes,No,Don't know,Don't know,Yes,Somewhat easy,Don't know,No,7.3,3,Moderate,0
+27,Female,No,Sometimes,26-100,No,Yes,Yes,Yes,No,No,Yes,Somewhat easy,No,No,6.6,5,Moderate,0
+42,Male,No,Rarely,26-100,No,Yes,Yes,Yes,No,No,Don't know,Somewhat easy,No,No,6.9,3,Low,0
+19,Male,No,Rarely,6-25,No,No,Don't know,No,Don't know,Don't know,Don't know,Somewhat easy,Yes,Yes,3.7,3,Low,0
+28,Female,No,Rarely,26-100,No,Yes,No,Not sure,No,Yes,Don't know,Somewhat difficult,No,Yes,3.4,5,Moderate,0
+48,Male,Yes,Sometimes,500-1000,No,No,No,No,Yes,No,Yes,Somewhat easy,Don't know,No,7.2,5,Moderate,1
+32,Female,No,Often,1000+,Yes,No,Yes,Not sure,No,Yes,Yes,Very easy,Don't know,No,6.4,9,Low,1
+26,Male,No,Sometimes,1-5,No,No,Yes,Not sure,Yes,No,Yes,Somewhat easy,Yes,Yes,6.2,1,Low,0
+40,Female,Yes,Sometimes,6-25,No,No,Yes,Yes,No,No,Don't know,Somewhat easy,No,No,7.3,1,High,1
+36,Male,Yes,Sometimes,6-25,No,Yes,No,No,No,No,Don't know,Don't know,No,No,5.8,9,Low,1
+26,Female,Yes,Sometimes,6-25,No,Yes,No,No,No,Yes,No,Somewhat easy,Don't know,Yes,6.5,5,Low,1
+52,Female,Yes,Sometimes,6-25,No,Yes,Yes,Yes,No,No,Yes,Don't know,Don't know,No,6.2,4,Moderate,1
+38,Male,No,Rarely,6-25,No,Yes,No,No,No,No,Don't know,Somewhat easy,Don't know,No,8.0,2,Moderate,0
+26,Female,No,Rarely,1000+,No,Yes,No,No,No,No,Don't know,Very easy,Don't know,No,4.4,9,Low,1
+45,Female,Yes,Rarely,500-1000,No,No,Yes,Yes,No,No,Yes,Somewhat difficult,Yes,No,6.0,6,Low,1
+63,Female,No,Often,1-5,No,Yes,Yes,Not sure,No,No,Don't know,Very difficult,Don't know,No,8.2,9,Low,1
+24,Male,No,Sometimes,6-25,No,No,No,No,Don't know,No,Yes,Somewhat easy,No,No,5.7,5,Moderate,1
+33,Male,No,Sometimes,26-100,No,No,No,Not sure,Yes,Yes,Don't know,Somewhat easy,Yes,No,7.0,4,Low,0
+33,Female,No,Rarely,6-25,No,No,Yes,Yes,No,Yes,Don't know,Very easy,Yes,No,9.0,7,Moderate,0
+50,Male,No,Rarely,26-100,Yes,No,Yes,Not sure,No,No,Don't know,Somewhat difficult,Yes,No,7.0,5,High,0
+21,Female,No,Never,26-100,Yes,No,No,Yes,Yes,No,Yes,Very easy,Don't know,No,9.6,8,High,0
+21,Female,No,Never,500-1000,Yes,No,Yes,Yes,Don't know,Yes,Yes,Somewhat easy,No,No,8.6,8,Moderate,0
+56,Female,Yes,Sometimes,100-500,No,Yes,No,No,Don't know,Yes,Don't know,Somewhat difficult,Don't know,Yes,6.0,2,Moderate,1
+57,Male,Yes,Sometimes,26-100,Yes,Yes,No,No,Yes,No,Yes,Very easy,No,No,5.2,5,Moderate,1
+34,Male,No,Rarely,26-100,Yes,No,Yes,No,Yes,No,Don't know,Very easy,Don't know,Yes,6.0,10,Moderate,0
+54,Non-Binary/Other,No,Sometimes,6-25,Yes,No,Yes,No,No,No,Don't know,Very easy,No,Yes,7.3,8,Moderate,1
+56,Female,No,Rarely,26-100,Yes,Yes,No,Yes,Don't know,No,Don't know,Don't know,No,No,7.3,3,Low,0
+46,Male,No,Often,26-100,Yes,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,No,No,7.7,7,Low,1
+53,Female,No,Rarely,1-5,No,Yes,Yes,No,Yes,Yes,Don't know,Don't know,Yes,Yes,5.6,3,High,0
+55,Female,No,Rarely,6-25,No,Yes,No,No,Yes,Don't know,Don't know,Somewhat easy,Don't know,No,5.8,6,High,0
+56,Male,No,Rarely,6-25,No,No,Yes,No,No,No,No,Somewhat difficult,No,No,7.5,2,Moderate,0
+54,Female,No,Never,500-1000,No,No,Yes,Not sure,Don't know,No,Yes,Very easy,Yes,No,9.4,6,High,0
+52,Male,Yes,Never,6-25,Yes,Yes,Yes,No,No,No,Yes,Somewhat easy,Don't know,No,5.4,6,Moderate,1
+24,Male,No,Sometimes,6-25,No,Yes,No,No,No,No,Yes,Very difficult,Yes,No,6.7,8,Moderate,0
+44,Male,No,Often,6-25,Yes,Yes,Yes,Not sure,Yes,Don't know,Don't know,Very difficult,No,No,6.3,5,Low,1
+45,Female,Yes,Sometimes,26-100,Yes,Yes,Don't know,No,No,No,Don't know,Very difficult,No,No,7.0,1,Moderate,0
+39,Male,No,Never,1-5,No,Yes,No,Yes,No,No,Don't know,Very difficult,Yes,No,5.2,8,Moderate,1
+31,Male,Yes,Sometimes,1000+,Yes,Yes,Yes,Yes,No,No,Don't know,Very easy,No,No,6.9,9,High,1
+24,Male,No,Never,500-1000,No,Yes,Yes,No,No,No,Don't know,Somewhat easy,No,Yes,8.4,1,Moderate,0
+54,Male,No,Never,26-100,Yes,Yes,Yes,Yes,Don't know,No,Don't know,Somewhat easy,No,No,4.7,5,Moderate,0
+39,Female,Yes,Sometimes,26-100,No,Yes,No,No,Yes,No,Yes,Don't know,Yes,No,8.1,6,Moderate,1
+22,Male,Yes,Sometimes,1-5,No,Yes,Don't know,Yes,No,Don't know,Don't know,Somewhat easy,Yes,No,5.2,4,Low,1
+19,Male,No,Never,6-25,Yes,Yes,No,Yes,No,No,No,Don't know,Yes,No,7.1,2,Low,0
+44,Female,No,Never,100-500,No,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,Don't know,No,7.4,5,Moderate,0
+38,Male,Yes,Often,1-5,Yes,Yes,No,Not sure,No,Yes,Yes,Somewhat difficult,Yes,No,7.3,4,Low,1
+55,Male,No,Never,6-25,No,No,Yes,No,Don't know,No,Don't know,Somewhat easy,No,No,6.4,7,Moderate,0
+32,Male,Yes,Rarely,26-100,Yes,No,No,Not sure,No,Yes,Don't know,Somewhat easy,Don't know,Yes,7.7,6,Low,1
+38,Male,No,Sometimes,6-25,No,No,No,Not sure,Yes,No,Don't know,Somewhat difficult,Don't know,Yes,5.2,3,Low,1
+27,Male,No,Never,1000+,No,No,Yes,Yes,No,No,Don't know,Somewhat easy,Don't know,No,8.0,9,Low,0
+40,Male,No,Never,1-5,Yes,Yes,Yes,Yes,No,No,Don't know,Don't know,Don't know,Yes,6.2,4,Low,0
+56,Male,No,Rarely,100-500,No,Yes,No,No,No,Don't know,Yes,Somewhat difficult,No,No,7.2,5,Low,0
+22,Female,No,Sometimes,26-100,No,Yes,No,Not sure,No,No,Yes,Somewhat easy,No,No,6.3,3,High,0
+18,Male,No,Sometimes,100-500,No,No,Yes,No,Yes,No,Don't know,Don't know,Yes,No,8.8,8,Low,1
+30,Female,Yes,Sometimes,6-25,No,No,Yes,Not sure,No,Yes,Yes,Somewhat difficult,Yes,No,7.4,7,High,1
+38,Female,Yes,Often,26-100,Yes,Yes,No,Yes,No,No,No,Somewhat difficult,No,Yes,7.6,7,High,1
+43,Male,Yes,Sometimes,500-1000,No,Yes,Yes,Yes,No,Yes,No,Somewhat easy,Yes,No,7.8,8,High,1
+62,Female,No,Rarely,26-100,Yes,Yes,Yes,No,No,No,No,Somewhat easy,Don't know,No,6.5,7,Moderate,0
+38,Male,Yes,Rarely,6-25,Yes,No,Yes,No,Yes,Yes,Yes,Somewhat difficult,Yes,No,7.2,3,Moderate,0
+35,Non-Binary/Other,No,Sometimes,26-100,No,Yes,Yes,Yes,No,No,No,Don't know,Yes,No,7.0,3,Low,0
+54,Male,No,Sometimes,100-500,No,Yes,No,Yes,Don't know,Don't know,Yes,Somewhat easy,Don't know,No,7.6,2,Low,0
+62,Male,No,Sometimes,26-100,No,Yes,Don't know,Yes,No,Yes,No,Very easy,Yes,No,6.2,1,High,0
+49,Male,No,Sometimes,1000+,Yes,Yes,No,No,No,No,Don't know,Somewhat difficult,Don't know,No,5.9,5,Low,1
+53,Non-Binary/Other,No,Never,6-25,No,No,Yes,Not sure,No,No,Don't know,Very easy,Don't know,No,8.3,4,High,0
+34,Male,No,Rarely,26-100,Yes,Yes,No,Not sure,Don't know,Don't know,Yes,Somewhat difficult,Don't know,No,7.8,2,Moderate,0
+52,Female,No,Rarely,100-500,Yes,No,No,No,Don't know,No,Don't know,Somewhat difficult,No,Yes,5.7,1,Low,0
+28,Male,No,Never,26-100,Yes,Yes,Yes,No,No,No,Yes,Somewhat easy,Don't know,No,9.3,3,Low,0
+38,Female,No,Never,500-1000,No,No,Don't know,No,Yes,Don't know,Don't know,Don't know,Yes,No,6.1,6,Moderate,0
+43,Male,Yes,Sometimes,1000+,No,No,Yes,Yes,Don't know,No,Don't know,Somewhat easy,Don't know,No,7.0,2,Moderate,1
+21,Female,No,Sometimes,26-100,Yes,Yes,Don't know,Yes,No,No,Don't know,Somewhat difficult,Yes,No,8.3,10,Moderate,1
+51,Male,No,Rarely,1-5,No,Yes,Yes,Yes,No,Yes,Don't know,Very easy,Yes,No,8.3,7,Low,0
+35,Male,Yes,Sometimes,1-5,Yes,Yes,No,Not sure,No,No,No,Somewhat easy,Don't know,No,5.9,7,Low,1
+57,Male,No,Sometimes,100-500,No,Yes,Yes,Not sure,No,Don't know,Yes,Very difficult,No,No,7.5,3,Low,0
+52,Male,Yes,Rarely,500-1000,No,No,Yes,No,Yes,Don't know,Don't know,Very easy,Don't know,No,6.4,1,Low,0
+58,Male,No,Sometimes,6-25,No,Yes,Yes,No,No,Don't know,Yes,Somewhat easy,No,No,7.3,9,Low,1
+46,Male,Yes,Sometimes,6-25,No,No,Don't know,Yes,No,Don't know,Yes,Somewhat easy,Don't know,No,6.6,5,Low,1
+46,Female,No,Sometimes,1-5,No,Yes,No,No,No,No,Yes,Very easy,Don't know,No,6.3,2,Low,0
+55,Male,No,Sometimes,100-500,No,Yes,Don't know,No,No,Don't know,Yes,Somewhat easy,No,No,5.5,8,Moderate,1
+59,Male,No,Sometimes,6-25,No,Yes,No,No,No,No,Don't know,Somewhat easy,No,No,8.3,10,Moderate,0
+38,Male,No,Never,26-100,No,Yes,Don't know,Yes,Yes,No,Don't know,Don't know,No,No,5.8,10,Low,1
+59,Male,Yes,Rarely,26-100,Yes,Yes,Yes,Not sure,No,No,Yes,Somewhat difficult,Don't know,Yes,8.7,4,Moderate,0
+30,Male,No,Never,100-500,Yes,No,Yes,No,No,No,Yes,Somewhat easy,Yes,No,6.4,10,Moderate,0
+58,Male,Yes,Often,26-100,No,Yes,No,Not sure,Don't know,Don't know,Don't know,Somewhat difficult,No,No,7.4,7,Moderate,1
+34,Male,No,Never,26-100,No,No,No,Not sure,No,No,Don't know,Very easy,No,No,8.8,5,Moderate,0
+26,Female,No,Never,6-25,Yes,Yes,No,Not sure,No,Yes,Don't know,Somewhat easy,Yes,No,6.2,3,Low,0
+58,Female,No,Often,26-100,No,Yes,Yes,Yes,No,Yes,Don't know,Somewhat easy,Yes,No,7.4,10,Low,1
+18,Male,No,Often,100-500,No,No,Yes,Yes,No,Don't know,Don't know,Very easy,No,No,7.4,8,Low,1
+19,Male,No,Sometimes,1000+,No,No,Don't know,Yes,Yes,No,Don't know,Don't know,Don't know,No,5.9,2,Low,1
+46,Female,No,Never,6-25,No,Yes,No,Yes,Don't know,No,Don't know,Very easy,No,Yes,7.1,1,Moderate,0
+50,Male,No,Never,1-5,No,No,Yes,No,No,No,Yes,Very difficult,No,No,7.8,5,High,0
+27,Male,No,Rarely,1-5,No,Yes,No,No,Yes,No,Don't know,Somewhat easy,No,No,9.0,4,Low,0
+57,Male,Yes,Never,6-25,No,Yes,Don't know,No,Yes,Yes,Yes,Very easy,No,No,6.3,10,Moderate,0
+38,Female,Yes,Never,100-500,No,Yes,Yes,Yes,No,No,Don't know,Somewhat difficult,Don't know,No,7.2,7,Moderate,0
+45,Female,Yes,Sometimes,1-5,No,No,Don't know,Not sure,Yes,Don't know,No,Somewhat difficult,No,No,6.6,9,Low,1
+28,Male,No,Often,26-100,No,Yes,Don't know,Yes,Yes,No,Don't know,Somewhat easy,Yes,No,7.1,6,High,1
+51,Male,Yes,Rarely,6-25,Yes,Yes,Don't know,Yes,No,No,Yes,Somewhat easy,Yes,Yes,6.0,1,Low,1
+25,Male,No,Sometimes,1-5,Yes,Yes,Don't know,No,Don't know,Yes,Don't know,Very easy,Don't know,No,6.6,8,High,0
+39,Female,Yes,Sometimes,26-100,No,Yes,No,No,No,No,Yes,Don't know,Don't know,No,8.8,2,Low,1
+25,Male,Yes,Rarely,6-25,Yes,Yes,Yes,No,Yes,Yes,Yes,Somewhat easy,No,No,7.0,4,Low,0
+32,Male,No,Sometimes,6-25,Yes,Yes,Yes,Yes,Yes,No,No,Very easy,Yes,No,6.9,3,Moderate,0
+34,Female,No,Rarely,100-500,No,Yes,Yes,No,No,No,Yes,Very difficult,No,No,5.7,6,High,0
+40,Male,Yes,Never,26-100,No,Yes,Yes,Yes,Yes,Don't know,No,Somewhat easy,Don't know,No,8.2,2,Low,0
+41,Female,No,Sometimes,1-5,Yes,Yes,Yes,Yes,No,No,No,Very easy,No,No,7.9,5,Moderate,0
+62,Male,Yes,Never,1000+,Yes,Yes,Yes,No,Yes,No,Don't know,Somewhat easy,Don't know,No,7.0,9,Moderate,0
+36,Male,No,Often,26-100,Yes,Yes,Yes,Yes,Don't know,No,No,Somewhat easy,Don't know,No,9.3,3,Low,1
+22,Male,No,Rarely,100-500,No,Yes,Yes,Yes,No,No,No,Very easy,Don't know,No,6.1,2,Moderate,0
+49,Female,Yes,Sometimes,1-5,Yes,No,Don't know,No,Yes,Yes,Don't know,Somewhat easy,No,No,5.4,2,Moderate,1
+61,Female,No,Rarely,1-5,Yes,Yes,Yes,Not sure,Don't know,No,Don't know,Don't know,No,No,6.7,9,Low,0
+18,Female,No,Never,1-5,No,Yes,No,Not sure,No,Don't know,No,Very easy,Don't know,No,5.7,6,Moderate,0
+40,Male,No,Never,6-25,No,Yes,No,No,No,No,No,Somewhat easy,No,No,7.1,2,High,0
+54,Female,Yes,Sometimes,26-100,Yes,No,Yes,Yes,Don't know,No,Don't know,Somewhat easy,No,Yes,6.9,3,Moderate,1
+25,Male,Yes,Sometimes,1000+,Yes,No,Don't know,Yes,No,Don't know,Yes,Somewhat difficult,Yes,No,8.3,1,High,0
+30,Male,No,Sometimes,26-100,No,Yes,No,Yes,No,No,No,Don't know,No,Yes,6.2,2,Low,1
+25,Female,No,Sometimes,6-25,No,Yes,Yes,No,No,No,Don't know,Somewhat easy,No,No,7.2,2,Low,0
+40,Male,No,Sometimes,26-100,No,Yes,Yes,No,Yes,No,Yes,Very easy,No,No,7.0,2,High,0
+60,Male,No,Sometimes,1-5,No,Yes,Yes,No,Yes,No,Don't know,Somewhat easy,Yes,No,7.9,7,High,0
+18,Male,No,Sometimes,26-100,No,Yes,Yes,No,No,No,No,Very easy,No,No,5.3,3,Low,0
+62,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,Yes,No,No,Don't know,Somewhat difficult,Yes,No,5.6,4,Low,1
+41,Male,Yes,Sometimes,100-500,No,No,No,No,No,Don't know,Don't know,Very easy,Don't know,No,6.0,2,Moderate,0
+52,Female,No,Sometimes,1000+,Yes,Yes,Don't know,Yes,No,No,Yes,Somewhat easy,No,Yes,5.4,5,Low,1
+41,Male,Yes,Rarely,6-25,No,Yes,No,No,Don't know,No,Don't know,Somewhat easy,Don't know,No,7.6,9,Low,1
+34,Female,Yes,Sometimes,26-100,Yes,Yes,Yes,No,Don't know,No,Don't know,Somewhat easy,Don't know,No,7.6,9,Moderate,1
+22,Female,Yes,Sometimes,500-1000,Yes,Yes,Yes,No,No,Yes,No,Somewhat easy,Don't know,No,8.2,7,High,1
+37,Male,No,Never,100-500,No,Yes,Yes,No,No,No,Don't know,Very easy,Don't know,No,6.6,8,Moderate,0
+38,Male,No,Never,26-100,Yes,Yes,Yes,No,No,No,Yes,Don't know,No,No,6.2,5,Moderate,0
+57,Male,Yes,Rarely,1000+,No,Yes,Yes,Yes,No,No,Don't know,Somewhat easy,Yes,No,5.6,5,Low,1
+48,Female,Yes,Sometimes,1-5,Yes,Yes,Don't know,Yes,Yes,No,Yes,Don't know,No,No,8.5,3,Moderate,1
+63,Male,Yes,Sometimes,1000+,Yes,Yes,Yes,No,Yes,No,Yes,Somewhat easy,No,No,6.5,6,Low,1
+53,Female,No,Never,1-5,No,Yes,Don't know,Yes,Don't know,Don't know,Yes,Very difficult,No,No,5.9,1,High,0
+28,Male,No,Sometimes,26-100,No,Yes,Yes,No,No,Don't know,Yes,Somewhat easy,No,No,7.8,3,Moderate,0
+32,Male,No,Often,500-1000,No,Yes,Don't know,No,No,Yes,Yes,Somewhat difficult,Don't know,No,6.4,2,Moderate,0
+36,Male,No,Never,6-25,Yes,Yes,No,Not sure,Yes,Don't know,Don't know,Somewhat easy,Yes,Yes,5.4,7,High,0
+24,Male,No,Often,26-100,No,Yes,No,Not sure,No,No,Don't know,Somewhat easy,No,No,5.7,9,Low,1
+45,Female,No,Often,6-25,No,Yes,Yes,Yes,No,Don't know,Yes,Somewhat difficult,Don't know,Yes,6.9,4,High,1
+60,Female,No,Sometimes,1000+,No,Yes,Don't know,Not sure,Don't know,No,Yes,Somewhat difficult,Don't know,Yes,5.4,7,Low,1
+22,Male,Yes,Sometimes,100-500,No,Yes,Don't know,No,Yes,No,Don't know,Somewhat difficult,Yes,No,6.7,8,Low,1
+22,Female,Yes,Often,100-500,No,Yes,No,No,No,Don't know,No,Very easy,Don't know,Yes,5.7,10,Low,1
+47,Male,Yes,Sometimes,26-100,No,Yes,No,Yes,Yes,No,Yes,Somewhat easy,Yes,No,5.6,2,High,1
+49,Female,Yes,Rarely,100-500,No,No,No,Not sure,No,Don't know,Don't know,Somewhat difficult,Don't know,No,6.2,7,High,0
+25,Female,No,Sometimes,6-25,No,Yes,Yes,Yes,No,Don't know,No,Very easy,No,No,7.0,3,Low,0
+27,Male,No,Sometimes,26-100,No,Yes,No,Not sure,Yes,Don't know,Yes,Somewhat easy,No,No,7.2,8,Low,1
+55,Male,Yes,Sometimes,100-500,Yes,Yes,Don't know,Yes,No,No,Don't know,Somewhat easy,Don't know,No,8.0,6,High,1
+64,Male,No,Rarely,6-25,Yes,Yes,Yes,No,Yes,No,Don't know,Somewhat easy,Yes,No,5.8,3,Low,0
+49,Male,No,Sometimes,1-5,No,No,Yes,No,No,No,Yes,Somewhat easy,Yes,No,8.6,8,Moderate,0
+45,Female,Yes,Never,1-5,Yes,Yes,Yes,Yes,No,Don't know,Don't know,Somewhat difficult,No,No,10.3,3,Moderate,0
+34,Male,No,Often,1-5,Yes,No,No,Yes,No,No,Don't know,Don't know,No,No,6.3,9,High,1
+48,Male,No,Rarely,500-1000,Yes,Yes,Yes,No,Don't know,No,Yes,Somewhat easy,Don't know,No,4.5,3,Moderate,0
+25,Female,No,Never,26-100,Yes,Yes,Yes,Yes,No,No,Yes,Don't know,No,No,4.5,1,Low,0
+57,Non-Binary/Other,Yes,Rarely,100-500,No,No,Yes,No,No,No,Yes,Somewhat difficult,Yes,No,6.2,2,High,0
+42,Male,Yes,Never,6-25,No,Yes,No,No,No,Yes,No,Don't know,Don't know,No,5.9,4,Low,0
+26,Male,No,Sometimes,6-25,No,Yes,Yes,Not sure,Yes,No,Yes,Very difficult,No,No,6.8,2,Low,0
+19,Male,Yes,Often,6-25,Yes,Yes,No,No,No,Don't know,No,Somewhat difficult,Yes,No,7.5,4,Low,1
+32,Male,No,Sometimes,100-500,No,Yes,Yes,Yes,No,Yes,Yes,Somewhat easy,No,Yes,5.1,4,High,1
+20,Female,No,Never,26-100,No,Yes,No,Yes,Don't know,Don't know,Don't know,Somewhat easy,Don't know,No,6.6,4,Moderate,0
+53,Male,Yes,Never,1000+,No,Yes,Don't know,Yes,Don't know,No,Don't know,Somewhat easy,No,No,6.1,1,Low,0
+21,Male,No,Sometimes,26-100,No,Yes,Yes,Not sure,No,No,Don't know,Don't know,No,No,9.4,9,Moderate,0
+31,Male,No,Often,26-100,Yes,No,Yes,Not sure,No,No,Don't know,Don't know,No,No,5.0,10,Low,1
+58,Male,Yes,Sometimes,26-100,No,No,Don't know,Yes,No,No,Don't know,Somewhat difficult,Yes,No,5.8,7,High,1
+58,Female,No,Sometimes,1000+,No,Yes,Yes,Yes,No,No,Don't know,Don't know,Yes,No,6.8,2,Low,0
+42,Female,No,Rarely,100-500,No,Yes,Yes,Not sure,Yes,Don't know,No,Don't know,Don't know,No,5.8,3,Moderate,0
+27,Male,No,Often,1-5,No,Yes,Don't know,Not sure,No,No,No,Somewhat easy,Don't know,No,8.3,8,Moderate,1
+38,Male,Yes,Sometimes,26-100,Yes,Yes,Don't know,Not sure,Don't know,No,Don't know,Somewhat difficult,Yes,No,5.5,7,Low,1
+53,Male,No,Rarely,26-100,No,No,No,Not sure,No,Yes,Yes,Somewhat easy,No,No,5.6,4,High,0
+29,Female,No,Rarely,100-500,No,Yes,Yes,No,No,No,Yes,Somewhat easy,Don't know,No,8.4,4,Low,0
+44,Female,Yes,Often,6-25,Yes,Yes,Yes,Yes,Yes,No,Don't know,Very easy,Yes,No,5.3,9,Moderate,1
+57,Female,Yes,Never,500-1000,No,No,Yes,No,Don't know,No,Don't know,Somewhat easy,Yes,No,7.9,5,Moderate,0
+19,Female,Yes,Rarely,1000+,Yes,No,No,No,No,Yes,Don't know,Somewhat difficult,Don't know,No,6.2,5,Moderate,0
+30,Female,No,Sometimes,6-25,Yes,Yes,No,No,No,Don't know,Yes,Somewhat easy,Don't know,No,6.0,7,Low,0
+49,Male,Yes,Never,500-1000,Yes,Yes,Don't know,No,Yes,No,Yes,Very difficult,Yes,No,6.1,1,High,0
+48,Female,Yes,Never,1-5,Yes,Yes,Yes,Yes,Yes,No,Don't know,Somewhat easy,No,No,5.3,3,Low,1
+33,Male,No,Sometimes,1-5,No,No,No,Yes,No,No,Yes,Very easy,Yes,No,8.0,2,Moderate,0
+49,Male,Yes,Often,1-5,Yes,Yes,Yes,No,Don't know,Don't know,Yes,Very difficult,No,No,7.0,10,Moderate,1
+49,Male,Yes,Sometimes,1-5,Yes,Yes,Yes,Yes,No,No,No,Somewhat difficult,Don't know,No,8.0,6,High,1
+51,Male,Yes,Often,100-500,No,Yes,No,No,Yes,Don't know,Don't know,Somewhat easy,No,Yes,8.3,6,Moderate,1
+28,Male,Yes,Sometimes,1-5,No,Yes,Yes,Not sure,No,No,Don't know,Somewhat easy,No,No,7.5,10,Low,1
+27,Female,Yes,Sometimes,6-25,No,Yes,No,Not sure,Yes,No,Don't know,Somewhat easy,No,No,4.9,1,Moderate,1
+32,Male,No,Rarely,1-5,Yes,No,No,No,Yes,No,Yes,Don't know,Yes,No,5.5,6,Low,0
+34,Female,Yes,Sometimes,6-25,No,No,Don't know,No,No,Don't know,No,Somewhat difficult,Yes,Yes,7.9,10,Low,1
+57,Male,Yes,Often,1-5,Yes,No,No,Yes,Don't know,No,Yes,Very easy,Don't know,Yes,6.9,2,High,1
+35,Male,No,Rarely,26-100,No,Yes,Don't know,No,Yes,Don't know,Don't know,Somewhat easy,No,Yes,7.6,4,Moderate,0
+26,Male,No,Rarely,1-5,Yes,No,No,No,No,No,No,Very difficult,Yes,No,6.7,6,Low,0
+42,Male,No,Sometimes,500-1000,No,No,Yes,No,No,Don't know,Yes,Somewhat difficult,No,Yes,6.2,3,Moderate,0
+57,Female,No,Never,100-500,Yes,Yes,Yes,Not sure,Yes,Yes,Don't know,Very difficult,Don't know,No,7.6,3,Low,0
+31,Male,Yes,Never,1-5,No,Yes,No,No,Yes,No,No,Somewhat easy,No,No,4.6,3,Low,0
+42,Male,No,Sometimes,500-1000,No,Yes,No,Yes,No,No,Don't know,Don't know,No,No,6.4,4,Low,0
+39,Male,No,Often,1-5,No,No,No,Yes,Yes,No,Don't know,Somewhat difficult,Yes,No,6.9,9,Moderate,1
+47,Female,No,Rarely,6-25,Yes,Yes,Yes,No,No,No,Yes,Somewhat difficult,Yes,Yes,7.1,4,Moderate,0
+37,Female,No,Never,1-5,No,No,Yes,No,Yes,No,Yes,Somewhat easy,Don't know,No,5.1,4,Moderate,0
+38,Female,Yes,Never,6-25,No,Yes,Yes,Not sure,No,Yes,Yes,Don't know,No,No,5.2,4,Low,0
+61,Male,No,Often,26-100,No,Yes,No,No,Yes,No,Yes,Somewhat difficult,Don't know,No,6.3,7,Moderate,0
+49,Male,Yes,Sometimes,100-500,Yes,Yes,No,No,Don't know,Yes,Yes,Very difficult,Don't know,Yes,6.7,5,Low,1
+63,Male,No,Rarely,6-25,Yes,Yes,No,No,No,No,Don't know,Somewhat easy,Don't know,Yes,8.8,2,Moderate,0
+38,Female,No,Sometimes,100-500,No,Yes,Yes,No,Don't know,Yes,Yes,Very easy,Yes,No,5.7,7,High,0
+52,Male,No,Rarely,6-25,No,No,Yes,No,No,Yes,Don't know,Somewhat easy,Yes,Yes,6.2,3,Moderate,0
+49,Male,Yes,Sometimes,100-500,No,Yes,No,No,No,Yes,Yes,Somewhat easy,No,No,8.9,1,Moderate,0
+47,Female,No,Often,6-25,No,Yes,No,No,No,No,Yes,Somewhat easy,Yes,Yes,8.2,9,High,1
+56,Male,No,Sometimes,1-5,No,Yes,Yes,Yes,Yes,Don't know,Yes,Somewhat easy,Don't know,No,5.4,5,Moderate,1
+29,Female,No,Sometimes,6-25,No,Yes,No,Not sure,No,Don't know,Don't know,Somewhat easy,Don't know,Yes,7.7,10,Moderate,1
+58,Male,No,Rarely,6-25,No,Yes,Yes,Yes,No,Yes,No,Very difficult,Don't know,No,7.9,1,Moderate,0
+64,Male,No,Sometimes,26-100,Yes,Yes,No,Yes,No,No,Don't know,Very easy,Yes,No,7.1,1,Low,0
+35,Female,No,Sometimes,100-500,No,No,Don't know,Yes,No,No,Don't know,Somewhat easy,Yes,No,5.3,1,Moderate,0
+38,Male,Yes,Never,1-5,Yes,Yes,No,Yes,No,No,Don't know,Don't know,No,No,6.0,9,Moderate,1
+30,Female,No,Sometimes,100-500,Yes,Yes,No,No,Don't know,No,Don't know,Somewhat easy,Don't know,No,6.0,8,Low,1
+38,Male,Yes,Rarely,26-100,Yes,Yes,Yes,Yes,No,No,Yes,Somewhat difficult,No,No,7.5,6,Low,1
+25,Male,No,Sometimes,500-1000,Yes,Yes,No,Yes,No,No,Don't know,Somewhat easy,Yes,No,6.2,10,High,1
+63,Female,No,Rarely,6-25,No,No,No,No,No,No,Don't know,Somewhat easy,Yes,Yes,6.5,6,Moderate,0
+57,Female,No,Often,26-100,No,Yes,No,No,Don't know,Yes,Don't know,Very easy,Don't know,No,6.0,6,Low,1
+63,Female,Yes,Never,500-1000,No,No,No,Yes,No,No,Yes,Somewhat easy,Don't know,Yes,4.8,4,Low,1
+24,Male,No,Sometimes,26-100,Yes,Yes,Yes,No,No,No,Don't know,Don't know,Don't know,No,10.2,5,Moderate,0
+40,Female,No,Sometimes,6-25,No,Yes,Don't know,No,Yes,No,Yes,Somewhat easy,Don't know,Yes,7.3,10,Low,1
+61,Male,No,Sometimes,1-5,Yes,No,No,Not sure,No,No,Yes,Very easy,No,No,8.7,3,Low,0
+49,Male,No,Rarely,6-25,No,Yes,Yes,No,No,Don't know,Don't know,Very difficult,Yes,Yes,5.3,3,Moderate,0
+28,Female,Yes,Sometimes,26-100,No,Yes,No,Yes,No,Don't know,Don't know,Somewhat easy,No,No,8.8,10,Moderate,1
+39,Male,No,Sometimes,100-500,No,Yes,Yes,No,Don't know,No,Don't know,Very easy,No,No,6.3,7,Low,0
+39,Female,No,Rarely,1-5,No,No,Yes,No,Don't know,No,Don't know,Very difficult,Don't know,No,7.5,5,Low,0
+60,Male,Yes,Rarely,26-100,No,Yes,Yes,Yes,No,No,Yes,Very easy,Yes,No,8.1,8,Moderate,1
+42,Male,Yes,Sometimes,26-100,Yes,Yes,No,Not sure,Don't know,No,Yes,Don't know,Yes,No,8.8,5,Low,1
+39,Male,No,Sometimes,26-100,No,Yes,Don't know,No,Yes,Yes,Don't know,Somewhat easy,No,No,6.7,4,Low,0
+45,Female,No,Rarely,26-100,No,Yes,No,Not sure,Don't know,No,No,Somewhat difficult,Yes,No,5.5,3,Low,0
+46,Female,No,Rarely,100-500,Yes,No,No,No,No,No,Don't know,Somewhat easy,No,Yes,6.8,2,Low,0
+30,Female,No,Rarely,6-25,No,Yes,Yes,No,No,No,Yes,Somewhat easy,Yes,Yes,7.6,3,Low,0
+35,Female,Yes,Sometimes,500-1000,No,Yes,Yes,No,Don't know,Don't know,No,Somewhat difficult,Yes,No,6.1,7,High,1
+19,Female,Yes,Sometimes,6-25,No,No,Yes,No,Don't know,Don't know,Don't know,Don't know,No,No,6.2,8,Low,1
+46,Female,Yes,Sometimes,6-25,Yes,Yes,No,No,No,Yes,Yes,Somewhat difficult,No,No,4.8,5,Low,1
+38,Male,Yes,Often,6-25,Yes,Yes,Don't know,Not sure,No,Yes,Don't know,Somewhat difficult,No,No,5.5,1,Low,1
+32,Male,No,Sometimes,1-5,No,Yes,Yes,No,Yes,Yes,No,Don't know,Yes,No,7.4,3,Moderate,0
+44,Male,Yes,Never,6-25,Yes,Yes,No,Not sure,No,No,No,Somewhat easy,Don't know,No,7.9,4,Moderate,0
+48,Non-Binary/Other,No,Never,1-5,No,Yes,Don't know,Not sure,No,No,Don't know,Very easy,Yes,No,8.2,10,Low,0
+32,Female,No,Rarely,100-500,No,Yes,Yes,Not sure,Yes,Don't know,Yes,Very easy,Yes,Yes,9.8,4,Moderate,0
+40,Male,No,Often,1-5,No,Yes,No,No,No,No,Don't know,Somewhat difficult,No,No,8.7,1,Low,0
+41,Female,No,Sometimes,100-500,No,Yes,No,No,No,Don't know,Yes,Very difficult,Yes,No,6.6,10,High,0
+61,Female,No,Rarely,1-5,No,Yes,No,Yes,No,No,Yes,Somewhat difficult,No,No,5.6,9,Low,1
+30,Male,Yes,Rarely,1000+,Yes,Yes,Yes,No,No,Don't know,Don't know,Don't know,Don't know,No,6.5,10,Low,1
+39,Male,Yes,Sometimes,100-500,Yes,Yes,No,Yes,No,No,Don't know,Somewhat difficult,Don't know,No,6.1,4,Low,1
+60,Female,Yes,Sometimes,1-5,No,No,No,Yes,No,No,No,Somewhat easy,No,Yes,7.0,2,Low,1
+54,Male,Yes,Never,100-500,No,Yes,Yes,Yes,No,No,Don't know,Very easy,No,Yes,8.0,9,Moderate,1
+50,Female,No,Often,26-100,No,Yes,No,Not sure,No,No,Don't know,Don't know,Yes,No,7.4,4,Low,0
+20,Male,Yes,Sometimes,100-500,No,Yes,Yes,Not sure,No,No,Yes,Very easy,No,No,8.8,4,Moderate,0
+36,Female,Yes,Never,26-100,No,No,Don't know,No,Yes,Yes,Yes,Somewhat easy,No,No,7.3,6,Low,0
+40,Non-Binary/Other,No,Often,26-100,Yes,No,No,No,No,Yes,Don't know,Somewhat easy,Don't know,No,5.1,8,Moderate,1
+46,Female,No,Never,100-500,Yes,Yes,Don't know,No,No,No,Yes,Somewhat easy,Yes,Yes,6.1,5,Low,0
+47,Male,No,Often,26-100,Yes,Yes,Yes,No,No,No,Yes,Somewhat difficult,No,No,7.3,8,Moderate,1
+56,Female,No,Often,1-5,No,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,Don't know,Yes,7.1,1,Low,1
+61,Female,Yes,Sometimes,100-500,No,Yes,Yes,Yes,No,No,Yes,Don't know,Don't know,No,8.5,4,Low,1
+64,Male,No,Sometimes,6-25,No,Yes,Yes,Yes,No,No,Don't know,Somewhat easy,Don't know,No,6.8,1,Low,0
+42,Female,No,Rarely,26-100,No,No,Yes,No,No,No,Don't know,Somewhat difficult,No,No,6.6,3,Moderate,0
+54,Male,No,Often,1-5,No,Yes,No,No,Yes,No,Don't know,Somewhat difficult,No,No,4.8,7,Moderate,1
+64,Female,No,Sometimes,26-100,No,Yes,Yes,No,Don't know,Yes,Don't know,Somewhat difficult,Don't know,No,5.8,1,Low,0
+25,Male,Yes,Sometimes,1000+,Yes,Yes,No,Not sure,No,Yes,No,Don't know,No,No,7.2,5,Low,1
+59,Male,No,Often,6-25,No,Yes,Yes,Yes,Don't know,Yes,Yes,Somewhat easy,Yes,No,7.1,1,Low,0
+33,Male,No,Often,6-25,No,No,No,Yes,No,Don't know,Yes,Very easy,Don't know,No,7.6,6,Low,1
+25,Female,Yes,Sometimes,26-100,Yes,No,No,No,No,No,Don't know,Very easy,No,No,7.4,9,Moderate,1
+18,Male,No,Rarely,100-500,Yes,Yes,No,Yes,Don't know,No,Yes,Very difficult,Don't know,No,6.7,3,Low,0
+61,Female,No,Often,26-100,No,Yes,Don't know,Yes,Yes,No,Yes,Don't know,Don't know,No,5.5,6,Low,1
+22,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,Yes,Yes,Don't know,Don't know,Somewhat easy,Don't know,No,6.8,4,Moderate,0
+20,Male,No,Often,1000+,No,Yes,Yes,No,No,No,Don't know,Somewhat difficult,Yes,No,6.7,6,Low,1
+18,Male,No,Sometimes,26-100,No,Yes,Yes,Yes,Don't know,Yes,No,Very easy,Don't know,No,8.6,2,Low,0
+21,Female,No,Rarely,1-5,Yes,Yes,Yes,No,No,Yes,Yes,Very easy,Don't know,No,8.5,4,Moderate,0
+57,Male,Yes,Rarely,1-5,No,No,No,No,No,No,Don't know,Somewhat difficult,Don't know,No,6.2,7,Low,1
+52,Female,No,Sometimes,26-100,Yes,Yes,No,Yes,No,No,Don't know,Very easy,No,No,6.0,6,High,0
+49,Female,Yes,Sometimes,6-25,No,No,No,No,No,Yes,Yes,Somewhat easy,Yes,No,5.0,9,Moderate,1
+59,Female,No,Rarely,6-25,Yes,Yes,Yes,Yes,No,No,Yes,Somewhat difficult,Don't know,No,6.6,7,Low,0
+51,Male,Yes,Sometimes,500-1000,No,No,Don't know,Not sure,No,Don't know,Don't know,Somewhat difficult,No,No,6.2,1,Low,0
+60,Male,No,Rarely,1-5,No,Yes,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,Yes,10.2,6,Low,0
+42,Female,No,Sometimes,100-500,Yes,Yes,Yes,Yes,No,Yes,Don't know,Somewhat difficult,No,Yes,5.4,3,Low,1
+27,Male,No,Sometimes,6-25,No,Yes,Yes,Not sure,No,Yes,Yes,Somewhat easy,No,No,6.9,8,High,0
+38,Female,No,Never,100-500,Yes,No,Don't know,Not sure,No,Yes,No,Very easy,Don't know,No,6.0,1,Low,0
+63,Male,No,Never,100-500,No,Yes,Don't know,Not sure,No,Don't know,Don't know,Somewhat difficult,No,No,6.8,10,High,0
+56,Female,No,Never,1-5,No,Yes,Yes,No,No,Don't know,Yes,Very easy,Don't know,No,6.4,2,Moderate,0
+44,Female,Yes,Sometimes,26-100,No,Yes,Yes,Yes,No,Don't know,Yes,Very easy,Yes,No,7.9,3,High,0
+44,Non-Binary/Other,No,Never,1-5,Yes,Yes,Don't know,Not sure,Yes,Don't know,Yes,Somewhat easy,No,No,7.4,3,Moderate,0
+19,Male,Yes,Never,500-1000,Yes,Yes,No,Yes,No,No,Don't know,Very difficult,No,No,7.8,7,Moderate,0
+58,Female,No,Often,500-1000,No,No,Yes,Yes,No,No,Don't know,Very easy,Don't know,No,5.8,8,Moderate,1
+30,Male,Yes,Often,26-100,No,Yes,No,Yes,Yes,No,Don't know,Very easy,No,No,8.2,9,Moderate,1
+26,Male,No,Sometimes,26-100,Yes,Yes,Don't know,Yes,No,No,Don't know,Very easy,No,No,6.2,7,Low,1
+53,Female,No,Often,6-25,No,Yes,Don't know,No,No,Don't know,Don't know,Somewhat easy,Don't know,No,5.0,8,High,1
+39,Female,No,Never,100-500,Yes,Yes,No,No,No,No,Don't know,Somewhat difficult,No,Yes,6.6,6,Moderate,0
+59,Non-Binary/Other,Yes,Sometimes,6-25,No,Yes,No,Not sure,No,No,Yes,Very easy,No,Yes,6.9,2,Low,1
+43,Female,No,Sometimes,6-25,Yes,Yes,Yes,Yes,Don't know,Don't know,Yes,Very difficult,No,No,5.2,1,High,0
+29,Male,No,Sometimes,26-100,Yes,Yes,Don't know,Not sure,No,Yes,Don't know,Somewhat difficult,No,No,7.9,3,High,0
+34,Male,No,Rarely,1-5,No,Yes,Yes,Not sure,No,Don't know,Yes,Somewhat difficult,No,No,5.7,9,Moderate,0
+31,Female,Yes,Sometimes,100-500,Yes,No,Don't know,Yes,No,Yes,Don't know,Somewhat easy,Yes,No,5.7,7,Low,1
+31,Male,No,Rarely,1-5,No,Yes,Yes,Yes,Don't know,No,Yes,Somewhat easy,Don't know,No,6.8,2,High,0
+51,Male,No,Sometimes,26-100,Yes,Yes,Don't know,Not sure,No,Yes,Yes,Somewhat easy,Don't know,No,7.9,1,Moderate,0
+37,Male,No,Never,6-25,No,No,Yes,No,No,No,Don't know,Somewhat easy,No,Yes,5.2,2,Moderate,0
+28,Male,No,Rarely,6-25,No,Yes,No,No,Yes,No,Don't know,Very easy,No,No,8.0,3,High,0
+33,Male,No,Rarely,26-100,Yes,Yes,Yes,No,No,No,Don't know,Somewhat difficult,Don't know,No,4.0,6,Low,0
+48,Male,Yes,Rarely,1000+,No,Yes,No,No,No,Don't know,Don't know,Somewhat easy,Yes,No,7.2,9,Low,1
+23,Male,Yes,Sometimes,100-500,No,No,Don't know,Yes,Yes,No,Yes,Somewhat easy,Don't know,Yes,5.3,8,Moderate,1
+36,Male,Yes,Never,6-25,No,Yes,No,No,No,No,Yes,Somewhat easy,Yes,No,5.8,10,Low,1
+54,Non-Binary/Other,Yes,Often,6-25,No,Yes,No,Yes,Don't know,Yes,Don't know,Very easy,No,No,9.1,9,Moderate,1
+21,Male,No,Rarely,500-1000,No,Yes,Yes,No,No,Don't know,Yes,Don't know,Don't know,No,5.5,8,Low,1
+64,Male,No,Never,26-100,Yes,Yes,Don't know,Not sure,No,Yes,Yes,Very easy,No,No,6.7,7,Low,0
+21,Female,Yes,Sometimes,1-5,Yes,Yes,No,No,Yes,No,No,Don't know,No,No,5.4,6,Low,1
+37,Male,No,Never,500-1000,No,Yes,No,Not sure,No,Yes,Yes,Somewhat difficult,Don't know,No,7.8,8,Moderate,0
+27,Female,Yes,Sometimes,100-500,No,Yes,No,No,No,No,Don't know,Very difficult,Don't know,No,7.3,6,Low,1
+41,Female,No,Sometimes,1000+,Yes,Yes,No,No,Yes,Don't know,Don't know,Somewhat easy,Don't know,No,7.5,2,Low,0
+52,Male,No,Rarely,500-1000,No,Yes,Yes,No,No,No,Don't know,Don't know,No,No,8.3,9,Low,0
+43,Male,Yes,Never,500-1000,No,Yes,No,Not sure,Don't know,No,Don't know,Very easy,No,No,6.4,9,Moderate,0
+54,Female,Yes,Rarely,1-5,Yes,Yes,No,No,No,Don't know,Yes,Somewhat easy,Don't know,No,8.2,3,High,0
+55,Female,No,Never,1-5,Yes,Yes,Don't know,Yes,Yes,No,No,Very easy,Don't know,No,8.7,9,Low,0
+38,Male,No,Never,26-100,No,No,Don't know,Not sure,No,Don't know,Yes,Somewhat easy,Don't know,No,7.2,2,Moderate,0
+57,Female,No,Rarely,26-100,Yes,Yes,Yes,No,Don't know,Yes,Yes,Somewhat easy,Don't know,Yes,5.4,3,Low,0
+56,Male,No,Rarely,26-100,No,Yes,Yes,Yes,No,No,No,Somewhat difficult,Yes,No,5.2,6,Low,1
+38,Non-Binary/Other,No,Sometimes,6-25,No,No,Yes,No,No,No,Yes,Somewhat easy,Don't know,Yes,7.4,4,High,0
+27,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,Not sure,Don't know,Don't know,Don't know,Very easy,Don't know,Yes,5.4,8,Low,1
+55,Female,No,Sometimes,26-100,Yes,Yes,No,No,No,No,Don't know,Somewhat difficult,Don't know,Yes,5.1,1,Low,1
+63,Female,No,Never,1-5,Yes,Yes,Don't know,Yes,Yes,No,Don't know,Somewhat easy,Yes,Yes,7.9,6,Low,0
+21,Female,No,Never,6-25,No,Yes,Yes,Not sure,No,Yes,Don't know,Very easy,Don't know,No,6.2,2,High,0
+62,Male,Yes,Often,26-100,No,No,Yes,Not sure,Don't know,No,Yes,Don't know,Yes,No,9.9,6,Moderate,1
+37,Male,No,Sometimes,100-500,Yes,No,Don't know,No,No,Yes,No,Don't know,Yes,No,5.9,1,Moderate,0
+34,Male,No,Often,6-25,No,Yes,Don't know,Yes,Yes,No,Yes,Very difficult,Don't know,No,6.2,2,Moderate,0
+24,Male,No,Rarely,26-100,Yes,Yes,No,Yes,No,No,No,Very difficult,Don't know,No,7.3,9,Low,1
+21,Male,Yes,Sometimes,100-500,Yes,Yes,No,No,No,No,Yes,Very easy,No,No,7.1,6,Moderate,1
+46,Female,No,Sometimes,26-100,Yes,Yes,No,Not sure,Don't know,Yes,Yes,Don't know,Don't know,No,6.7,8,Low,1
+31,Male,Yes,Rarely,1-5,Yes,No,Yes,Yes,No,Don't know,Don't know,Somewhat easy,No,No,6.7,7,Moderate,0
+20,Male,No,Sometimes,26-100,Yes,No,Yes,Yes,No,Yes,Don't know,Very easy,Yes,No,11.0,9,Moderate,1
+41,Non-Binary/Other,No,Sometimes,6-25,Yes,Yes,Yes,Yes,Don't know,Yes,Don't know,Very difficult,Yes,No,9.0,9,Low,1
+54,Female,No,Rarely,500-1000,No,Yes,Yes,No,No,Don't know,No,Somewhat easy,Don't know,No,7.9,4,Low,0
+33,Female,No,Rarely,1-5,No,Yes,Don't know,Yes,Yes,Don't know,Don't know,Somewhat easy,Yes,No,5.2,7,Moderate,0
+21,Non-Binary/Other,No,Sometimes,26-100,Yes,Yes,No,Yes,Don't know,No,Don't know,Very easy,Yes,No,6.7,5,Low,1
+41,Male,No,Often,1-5,Yes,No,Yes,Yes,No,Yes,Don't know,Somewhat easy,Don't know,No,7.7,7,Low,1
+51,Male,Yes,Rarely,26-100,Yes,Yes,No,No,No,No,Yes,Somewhat easy,No,Yes,7.8,4,Low,1
+47,Female,No,Rarely,26-100,Yes,No,Yes,No,No,No,Don't know,Somewhat easy,Don't know,Yes,8.5,10,Moderate,0
+35,Female,No,Rarely,6-25,No,Yes,No,Yes,Yes,No,Don't know,Very easy,Don't know,No,6.0,1,High,0
+36,Male,No,Sometimes,26-100,No,Yes,Don't know,Not sure,Don't know,No,Yes,Somewhat easy,Don't know,No,6.7,4,Moderate,0
+48,Female,Yes,Rarely,6-25,Yes,Yes,Yes,Yes,No,No,Yes,Somewhat easy,No,No,5.8,10,Moderate,1
+36,Male,No,Often,6-25,Yes,Yes,Yes,Yes,No,Yes,Yes,Somewhat easy,No,No,8.5,3,Moderate,0
+63,Male,No,Rarely,26-100,Yes,Yes,No,Not sure,Yes,Don't know,Don't know,Don't know,No,No,7.7,9,Low,0
+36,Male,Yes,Rarely,6-25,Yes,No,No,No,No,Don't know,Don't know,Somewhat easy,No,No,6.1,5,Low,0
+39,Female,No,Sometimes,500-1000,No,Yes,Yes,No,No,Yes,Yes,Very difficult,Yes,No,7.1,4,Moderate,0
+41,Female,Yes,Sometimes,26-100,Yes,Yes,No,Yes,No,No,No,Very easy,No,Yes,6.9,8,Moderate,1
+62,Male,Yes,Sometimes,26-100,No,Yes,No,Not sure,Don't know,Yes,Don't know,Somewhat easy,Yes,Yes,5.7,5,Moderate,1
+29,Female,Yes,Rarely,1-5,No,Yes,Yes,No,No,Don't know,Yes,Very easy,Don't know,No,8.0,3,Moderate,0
+47,Male,Yes,Often,26-100,No,Yes,Yes,Not sure,No,No,Yes,Somewhat easy,Don't know,No,6.9,2,High,1
+55,Male,No,Never,100-500,No,No,Yes,Yes,No,Yes,Yes,Very easy,Yes,Yes,6.1,8,High,0
+48,Female,Yes,Often,6-25,No,Yes,Don't know,No,No,Yes,Don't know,Somewhat easy,No,No,5.6,2,Low,1
+53,Female,No,Never,100-500,Yes,Yes,Don't know,Not sure,No,Yes,Don't know,Somewhat easy,Don't know,No,7.9,8,Low,0
+36,Female,Yes,Sometimes,6-25,No,Yes,Don't know,Not sure,No,No,No,Somewhat easy,No,No,7.1,5,Moderate,1
+62,Female,No,Sometimes,100-500,No,Yes,No,Yes,No,No,Don't know,Somewhat difficult,Don't know,No,5.9,8,Low,1
+53,Female,No,Rarely,1-5,Yes,Yes,No,Not sure,No,Yes,Don't know,Don't know,No,No,6.2,5,High,0
+47,Male,Yes,Often,500-1000,No,Yes,No,Yes,No,No,Yes,Very easy,Don't know,No,6.8,1,Low,1
+50,Male,Yes,Never,26-100,No,Yes,Don't know,No,Don't know,No,Don't know,Somewhat difficult,Don't know,No,6.9,2,Moderate,0
+35,Male,No,Rarely,6-25,No,Yes,Yes,Yes,Yes,Yes,Yes,Somewhat difficult,Yes,No,7.0,6,Moderate,0
+45,Male,No,Sometimes,6-25,Yes,Yes,No,No,Yes,No,Don't know,Somewhat easy,No,No,4.5,3,Moderate,0
+64,Male,No,Rarely,26-100,Yes,Yes,No,Yes,Yes,No,Yes,Don't know,No,No,7.0,8,Low,1
+28,Female,Yes,Sometimes,1000+,Yes,No,No,Yes,No,No,Don't know,Don't know,Don't know,No,5.2,5,High,1
+62,Male,No,Never,6-25,Yes,Yes,Yes,Yes,No,Don't know,Yes,Somewhat easy,Yes,No,8.6,3,Low,0
+50,Male,No,Never,1-5,No,Yes,No,Yes,Yes,Don't know,Don't know,Somewhat difficult,No,No,8.2,10,Moderate,0
+34,Male,No,Never,26-100,No,Yes,No,Not sure,No,No,Yes,Somewhat difficult,No,No,8.3,7,Moderate,0
+23,Female,Yes,Rarely,26-100,Yes,Yes,Yes,Not sure,No,No,Don't know,Somewhat easy,Don't know,No,3.6,8,Low,1
+21,Male,No,Sometimes,26-100,No,No,No,Not sure,No,Don't know,Yes,Somewhat easy,Don't know,No,6.4,4,High,0
+37,Female,Yes,Sometimes,26-100,No,No,Yes,Yes,No,Yes,Don't know,Don't know,No,No,6.7,9,Moderate,1
+64,Male,No,Often,6-25,Yes,Yes,Don't know,No,No,Yes,Don't know,Very difficult,Yes,No,7.5,6,Moderate,0
+44,Male,No,Sometimes,500-1000,No,Yes,No,No,No,Yes,Yes,Very easy,Yes,No,8.0,1,Moderate,0
+32,Female,Yes,Rarely,26-100,No,Yes,No,Not sure,Yes,No,Don't know,Very easy,No,Yes,8.5,5,Moderate,1
+23,Female,No,Rarely,1-5,No,Yes,Yes,No,Yes,Don't know,No,Don't know,No,No,3.8,5,Low,0
+64,Male,Yes,Rarely,100-500,No,Yes,Yes,Not sure,No,No,Don't know,Very easy,No,Yes,5.8,7,Moderate,1
+31,Female,No,Rarely,26-100,No,No,No,Not sure,No,No,Don't know,Somewhat difficult,Don't know,No,6.9,7,Moderate,0
+28,Male,No,Sometimes,6-25,No,No,Yes,Not sure,No,No,Yes,Somewhat easy,No,No,7.9,6,Low,0
+56,Male,No,Never,26-100,No,No,No,Yes,Yes,Yes,Don't know,Very easy,Don't know,Yes,7.8,8,Moderate,0
+26,Female,Yes,Rarely,6-25,No,No,Yes,Yes,Yes,No,Yes,Very easy,Yes,No,7.4,2,Moderate,0
+43,Female,No,Often,26-100,No,Yes,Don't know,No,Don't know,Yes,Yes,Somewhat easy,Yes,No,6.0,7,Moderate,0
+33,Female,No,Sometimes,500-1000,No,Yes,No,No,No,Yes,Don't know,Very easy,No,No,6.1,10,Low,1
+22,Female,No,Rarely,1-5,Yes,Yes,Yes,Yes,No,Don't know,Don't know,Somewhat difficult,Don't know,No,6.0,7,Low,0
+27,Female,No,Never,6-25,No,Yes,No,Yes,Don't know,Don't know,Yes,Somewhat difficult,No,No,5.5,4,Low,0
+20,Female,No,Rarely,100-500,No,Yes,Don't know,No,No,Don't know,Yes,Somewhat easy,Don't know,No,5.5,10,Moderate,0
+30,Female,No,Often,1000+,Yes,No,No,No,No,No,Don't know,Somewhat difficult,No,No,5.4,2,High,1
+60,Female,No,Never,26-100,No,No,Yes,Yes,No,Don't know,Yes,Somewhat easy,No,Yes,7.2,4,Low,0
+47,Female,Yes,Rarely,26-100,Yes,No,No,No,Yes,No,Don't know,Somewhat easy,Don't know,No,7.0,4,Low,0
+62,Female,No,Never,26-100,Yes,No,Yes,No,No,No,Don't know,Somewhat easy,No,Yes,5.6,6,Moderate,0
+23,Female,No,Sometimes,1000+,No,No,Yes,No,No,No,Yes,Somewhat easy,Yes,No,4.6,7,Low,1
+34,Male,No,Never,500-1000,No,Yes,Yes,Yes,No,No,No,Don't know,Yes,No,6.3,3,Low,0
+62,Female,No,Sometimes,6-25,Yes,No,No,No,No,No,Don't know,Somewhat difficult,Don't know,No,8.7,10,Moderate,0
+36,Female,No,Sometimes,26-100,No,Yes,Yes,No,No,No,No,Somewhat easy,Don't know,No,6.8,1,Moderate,0
+59,Male,Yes,Sometimes,26-100,No,Yes,Don't know,Yes,Yes,No,Don't know,Somewhat difficult,Yes,No,7.8,3,Moderate,1
+52,Female,No,Rarely,100-500,Yes,No,Yes,No,Yes,No,Don't know,Somewhat easy,No,No,7.0,9,Moderate,0
+63,Male,No,Sometimes,26-100,No,No,Yes,Yes,Yes,No,Don't know,Very easy,Don't know,No,6.7,1,Low,0
+43,Male,No,Sometimes,26-100,No,Yes,No,Yes,Yes,No,No,Somewhat easy,Don't know,Yes,4.9,8,High,1
+22,Female,Yes,Rarely,1000+,No,Yes,Yes,No,No,Don't know,Yes,Somewhat difficult,No,No,6.3,2,Low,0
+46,Male,Yes,Sometimes,1-5,No,Yes,No,Yes,No,No,Don't know,Somewhat easy,Don't know,Yes,6.1,6,Low,1
+54,Female,Yes,Never,6-25,No,Yes,Yes,Yes,Yes,No,Don't know,Very difficult,No,No,8.7,3,Low,0
+37,Female,No,Never,26-100,Yes,No,Yes,Not sure,Don't know,Yes,Don't know,Somewhat easy,Yes,No,7.0,7,Low,0
+38,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,Yes,No,Don't know,Yes,Somewhat easy,Yes,No,8.5,2,Low,1
+27,Male,No,Rarely,1-5,No,Yes,Yes,Not sure,No,No,Don't know,Don't know,No,No,8.3,4,Moderate,0
+22,Male,No,Sometimes,1-5,No,Yes,Yes,No,No,No,Yes,Somewhat easy,No,Yes,5.7,10,Moderate,1
+53,Female,Yes,Rarely,26-100,Yes,Yes,No,Yes,No,Don't know,Don't know,Very difficult,Don't know,No,6.8,9,Low,1
+23,Non-Binary/Other,No,Often,500-1000,No,Yes,No,Yes,Yes,No,Don't know,Very difficult,Yes,Yes,9.0,6,Moderate,1
+43,Female,No,Often,26-100,No,No,No,No,Don't know,Yes,Don't know,Don't know,No,Yes,7.5,4,Moderate,0
+21,Male,No,Often,26-100,Yes,Yes,No,No,Yes,Yes,No,Very easy,Yes,No,7.5,2,Low,0
+56,Female,No,Rarely,6-25,Yes,Yes,No,Yes,Don't know,No,Don't know,Somewhat easy,Don't know,Yes,8.0,10,Low,1
+56,Male,No,Rarely,100-500,Yes,Yes,Don't know,Yes,No,No,Yes,Somewhat difficult,Don't know,No,7.4,9,Low,1
+52,Female,No,Sometimes,100-500,No,Yes,Yes,Not sure,No,Yes,Don't know,Somewhat easy,Yes,No,7.5,4,Low,0
+18,Male,No,Never,26-100,Yes,No,Yes,Yes,No,Yes,Yes,Somewhat easy,No,No,7.2,9,Moderate,0
+41,Female,No,Never,6-25,No,Yes,Yes,Not sure,No,Yes,No,Very easy,Yes,No,6.4,2,Low,0
+53,Male,Yes,Sometimes,1-5,No,No,Yes,No,Yes,No,Yes,Somewhat easy,No,No,5.4,7,Low,1
+23,Non-Binary/Other,No,Sometimes,1-5,No,Yes,Yes,No,No,Yes,Don't know,Somewhat easy,Yes,No,4.4,5,Low,1
+58,Male,No,Often,26-100,Yes,Yes,No,Yes,No,Yes,Don't know,Somewhat easy,No,No,6.4,8,Moderate,1
+63,Female,No,Rarely,100-500,Yes,Yes,Yes,Yes,No,No,Don't know,Very easy,Don't know,No,7.4,8,Low,1
+61,Female,Yes,Rarely,500-1000,No,Yes,Don't know,Not sure,Yes,No,Don't know,Very easy,No,No,7.1,4,Moderate,0
+48,Male,No,Never,26-100,No,No,Yes,Yes,No,No,Don't know,Very easy,Yes,No,7.6,4,Low,0
+37,Female,Yes,Often,100-500,No,Yes,Yes,Yes,Don't know,No,Yes,Somewhat difficult,No,No,6.6,8,Moderate,1
+41,Female,No,Sometimes,1000+,No,Yes,Don't know,No,No,No,Don't know,Somewhat difficult,No,No,10.3,3,High,0
+42,Male,No,Sometimes,6-25,Yes,Yes,Don't know,Yes,No,No,Don't know,Very easy,No,No,9.4,7,Moderate,0
+53,Male,Yes,Often,6-25,Yes,Yes,Yes,No,Don't know,Don't know,Yes,Very easy,Yes,No,4.8,8,Moderate,1
+38,Female,No,Sometimes,1000+,Yes,No,No,Not sure,No,Yes,Yes,Somewhat easy,Don't know,No,7.7,8,Moderate,0
+47,Male,No,Sometimes,6-25,Yes,Yes,Don't know,No,No,No,Yes,Somewhat easy,No,No,8.1,10,Moderate,0
+41,Female,No,Rarely,500-1000,No,Yes,No,Not sure,No,No,Yes,Very difficult,Yes,No,4.0,4,Moderate,0
+61,Male,Yes,Sometimes,1000+,Yes,No,Yes,Not sure,No,Yes,No,Very difficult,Yes,No,7.0,9,Low,1
+59,Female,Yes,Sometimes,26-100,Yes,Yes,Don't know,Yes,No,Don't know,Yes,Don't know,Don't know,Yes,7.5,10,Moderate,1
+47,Male,Yes,Sometimes,100-500,No,Yes,No,Yes,Yes,No,Don't know,Somewhat easy,No,No,6.8,4,High,1
+39,Female,Yes,Often,100-500,Yes,Yes,Yes,No,No,No,Yes,Somewhat easy,Don't know,No,7.3,8,Low,1
+45,Non-Binary/Other,No,Often,26-100,Yes,Yes,No,No,No,No,Yes,Somewhat difficult,No,No,6.9,6,High,0
+24,Non-Binary/Other,Yes,Sometimes,6-25,Yes,Yes,Yes,Yes,Don't know,No,Don't know,Very easy,No,No,7.7,5,Moderate,1
+52,Female,No,Sometimes,1-5,No,Yes,Don't know,Not sure,Yes,No,Don't know,Very easy,Don't know,No,8.8,4,Moderate,0
+45,Male,Yes,Sometimes,6-25,No,Yes,Yes,No,No,No,Yes,Very easy,Yes,No,7.8,5,Moderate,1
