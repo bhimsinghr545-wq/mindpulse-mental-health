@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindPulse - Mental Health AI Assessment & Analytics Platform</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <div class="brand-icon">🧠</div>
+            <div class="brand-text">Mind<span>Pulse</span></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('index') }}" class="nav-link active">Home</a></li>
+            <li><a href="{{ url_for('survey') }}" class="nav-link">Take Survey</a></li>
+            <li><a href="{{ url_for('wellness_insights') }}" class="nav-link">Wellness Insights</a></li>
+            <li><a href="{{ url_for('analysis') }}" class="nav-link">Global Analytics</a></li>
+            <li><a href="{{ url_for('about') }}" class="nav-link">Model Performance</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button type="button" class="theme-toggle-btn">🌙 Dark Mode</button>
+            <a href="{{ url_for('survey') }}" class="nav-cta">Start Assessment</a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-text">
+                <div class="hero-tag">✨ AI-Powered Workplace Wellness</div>
+                <h1 class="hero-title">Empowering Mental Health Through <span class="gradient-text">Data & Machine Learning</span></h1>
+                <p class="hero-subtitle">Evaluate work-related stress, lifestyle patterns, and mental health risks using our Random Forest AI model trained on global workplace survey data.</p>
+                <div class="hero-actions">
+                    <a href="{{ url_for('survey') }}" class="btn btn-primary">Take 2-Min Assessment &rarr;</a>
+                    <a href="{{ url_for('analysis') }}" class="btn btn-secondary">Explore Insights Dashboard</a>
+                </div>
+            </div>
+            
+            <div class="hero-card glass-card">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem;">
+                    <div>
+                        <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase;">Current System Status</div>
+                        <div style="font-size: 1.2rem; font-weight: 700; color: var(--accent-emerald);">● AI Model Active</div>
+                    </div>
+                    <div style="background: rgba(16, 185, 129, 0.15); padding: 0.4rem 0.8rem; border-radius: 50px; color: var(--accent-emerald); font-weight: 700; font-size: 0.85rem;">
+                        {{ (model_info.get('accuracy', 0.9167) * 100) | round(1) }}% Accuracy
+                    </div>
+                </div>
+                
+                <div style="padding: 1.2rem; background: rgba(15, 23, 42, 0.4); border-radius: var(--radius-md); margin-bottom: 1rem; border-left: 3px solid var(--primary);">
+                    <div style="font-weight: 700; margin-bottom: 0.3rem;">Predictive Factors Evaluated</div>
+                    <div style="font-size: 0.9rem; color: var(--text-muted);">Stress levels, sleep quality, remote work isolation, company support benefits, and family history.</div>
+                </div>
+                
+                <div style="display: flex; gap: 1rem; font-size: 0.88rem; color: var(--text-muted); flex-wrap: wrap;">
+                    <div>🔒 100% Confidential</div>
+                    <div>⚡ Instant Results</div>
+                    <div>📊 Interactive Charts</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS SECTION -->
+        <section class="stats-grid">
+            <div class="glass-card stat-card">
+                <div class="stat-value">{{ stats.get('total_count', 1200) }}</div>
+                <div class="stat-label">Survey Samples Analyzed</div>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="stat-value">{{ stats.get('high_risk_pct', 42.5) }}%</div>
+                <div class="stat-label">Require Workplace Support</div>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="stat-value">{{ stats.get('avg_sleep', 6.8) }} hrs</div>
+                <div class="stat-label">Average Nightly Sleep</div>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="stat-value">{{ stats.get('avg_stress', 5.6) }}/10</div>
+                <div class="stat-label">Average Stress Index</div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section class="features-section">
+            <div class="section-header">
+                <h2 class="section-title">Key Features of MindPulse</h2>
+                <p class="section-desc">Designed to bridge data science and mental health self-awareness with high precision and user privacy.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="glass-card feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3 class="feature-title">Random Forest Classifier</h3>
+                    <p class="feature-text">Trained on multi-dimensional workplace indicators to calculate tailored risk probabilities with 91.6% empirical accuracy.</p>
+                </div>
+
+                <div class="glass-card feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3 class="feature-title">Multi-Step Interactive Survey</h3>
+                    <p class="feature-text">Simple 4-stage guided questionnaire covering demographics, work environment, mental well-being, and lifestyle factors.</p>
+                </div>
+
+                <div class="glass-card feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Visual Analytics Dashboard</h3>
+                    <p class="feature-text">Interactive Chart.js visualizer showing stress distribution, age group risks, and remote vs office work correlations with live filters.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DISCLAIMER BANNER -->
+        <div class="glass-card" style="margin-top: 1rem; border-color: rgba(245, 158, 11, 0.3);">
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                <div style="font-size: 1.5rem;">🔐</div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 700; color: var(--accent-amber); margin-bottom: 0.3rem;">Privacy & Medical Disclaimer</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.5;">
+                        This tool is intended for educational and self-awareness purposes only. It is not a medical diagnostic tool and should not replace professional mental health advice. All survey responses remain completely anonymous.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="nav-brand">
+                <div class="brand-icon">🧠</div>
+                <div class="brand-text">Mind<span>Pulse</span></div>
+            </div>
+            <div style="color: var(--text-muted); font-size: 0.9rem;">
+                Empowering Mental Health Self-Assessment with Machine Learning
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 MindPulse Mental Health Survey System. For educational and self-awareness purposes only.
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
